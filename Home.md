@@ -1,10 +1,13 @@
 # PFQ
 
-PFQ is a multi-language network monitoring framework designed for the Linux Kernel 3.x. It is highly optimized for multi-core processors, as well as for network devices equipped with multiple hardware queues (i.e. Intel 82599 10G).
+PFQ is a network monitoring framework designed for the Linux kernel that allows efficient
+packet capturing, in-kernel aggregation, functional processing and packet steering
+across sockets.
 
-PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11 and Haskell languages.
-
-It works with vanilla drivers and provides a script (pfq-omatic) designed to obtain accelerated versions of the drivers away from their source codes.
+PFQ is highly optimized for multi-core architecture, as well as for network
+devices equipped with multiple hardware queues. It works with any device
+driver (the ones shipped with the Linux Kernel) and provides a script (pfq-omatic)
+that patches and compiles source codes on-the-fly to obtain accelerated drivers.
 
 Before you start using PFQ, please read the [Getting Started Guide](https://github.com/pfq/PFQ/wiki/Getting-Started-Guide)
 
