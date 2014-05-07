@@ -16,7 +16,7 @@ Kernel space
 
 User space
 
-* Library design
+* [Libraries](https://github.com/pfq/PFQ/wiki/PFQ-Libraries)
 
 * API
     * [C Library](http://pfq.github.io/PFQ/api/c/html/index.html)
