@@ -7,3 +7,16 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 It works with vanilla drivers and provides a script (pfq-omatic) designed to obtain accelerated versions of the drivers away from their source codes.
 
 ***
+
+### Table of contents
+
+* The kernel module
+* User-space libraries
+    * C library (API)
+    * C++11 library (API)
+    * Haskell library (API) 
+* Pfq-lang
+    * pfq-lang C++11 eDSL.
+    * pfq-lang Haskell eDSL.
+* Accelerated drivers and the pfq-omatic tool
+* The irq-affinity tool
