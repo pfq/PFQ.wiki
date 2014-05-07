@@ -16,9 +16,9 @@ Kernel space
 
 User space
 
-* Libraries
+* Libraries (API)
     * C library (API)
-    * C++11 library (API)
+    * [C++11 Library](http://pfq.github.io/PFQ/api/C++/html/index.html)
     * Haskell library (API) 
 
 Q-lang
