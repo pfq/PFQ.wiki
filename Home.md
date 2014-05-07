@@ -12,13 +12,20 @@ Before you start using PFQ, please read the [Getting Started Guide](https://gith
 
 ### Table of contents
 
+Kernel space
+
 * The kernel module
-* User-space libraries
+
+User space
+
+* Libraries
     * C library (API)
     * C++11 library (API)
     * Haskell library (API) 
 * Pfq-lang
     * pfq-lang C++11 eDSL.
     * pfq-lang Haskell eDSL.
+* Examples
+    * pfq-counter
 * Accelerated drivers and the pfq-omatic tool
 * The irq-affinity tool
