@@ -1,22 +1,10 @@
 This guide covers the following topics:
 
-1. What is PFQ and why you'd want to use it.
-2. HW and SW Requirements.
-3. Obtaining source codes.
-4. Step-by-step instructions for setting up the software.
+1. HW and SW Requirements.
+2. Obtaining source codes.
+3. Step-by-step instructions for setting up the software.
 
 ***
-
-## What is PFQ
-
-PFQ is a network monitoring framework designed for the Linux kernel that allows efficient
-packet capturing, in-kernel aggregation, functional processing and packet steering
-across sockets.
-
-PFQ is highly optimized for multi-core architecture, as well as for network
-devices equipped multiple hardware queues. It works with any device
-driver (the ones shipped with the Linux Kernel) and provides a script (pfq-omatic)
-that patches and compiles source codes on-the-fly to obtain accelerated drivers.
 
 ## HW and SW Requirements
 
