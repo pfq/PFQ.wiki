@@ -6,7 +6,7 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 
 It works with vanilla drivers and provides a script (pfq-omatic) designed to obtain accelerated versions of the drivers away from their source codes.
 
-Before you start using PFQ, please read the Getting Started Guide: Getting Started Guide
+Before you start using PFQ, please read the [Getting Started Guide](https://github.com/pfq/PFQ/wiki/Getting-Started-Guide)
 
 ***
 
