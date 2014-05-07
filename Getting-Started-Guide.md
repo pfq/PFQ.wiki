@@ -36,17 +36,19 @@ The _master_ is the stable branch, while the _experimental_ is the branch of the
 
 ## Step-by-step instructions for setting up the software
 
-1. Compile the kernel module.
+1. Compile and install the kernel module.
 
-> cd kernel && make && make install
+`cd kernel && make && make install`
 
-2. Compile user-space libraries and tools.
+2. Compile user-space libraries.
 
-> cd user/C && cmake . && make && make install
+`cd user/C && cmake . && make && make install`
 
-> cd user/test && cmake . && make
+3. Compile user-space tools.
 
-> cd user/tools && cmake . && make
+`cd user/test && cmake . && make`
 
-> cd user/Haskell && make
+`cd user/tools && cmake . && make`
+
+`cd user/Haskell && make`
 
