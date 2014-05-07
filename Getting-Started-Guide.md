@@ -11,7 +11,7 @@ This guide covers the following topics:
 
 PFQ is a multi-language network monitoring framework designed for the Linux Kernel 3.x. It is highly optimized for multi-core processors, as well as for network devices equipped with multiple hardware queues (i.e. Intel 82599 10G).
 
-PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11 and Haskell languages.
+PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11/14 and Haskell languages.
 
 ## HW and SW Requirements
 
@@ -19,7 +19,7 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 * Linux kernel 3.0 or higher.
 * Kernel headers, required to compile modules for your kernel.
 * A gcc compiler, the one used to compile the kernel in use.
-* A g++ compiler, g++-4.7 or higher, clang-3.3 or higher, required to compile the user-space tools and applications.
+* A g++ compiler, g++-4.7 or clang-3.3 (or higher), required to compile the user-space tools and applications.
 * Haskell-platform: to compile user-space tools.
 * CMake and make tool.
 
