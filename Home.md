@@ -12,7 +12,7 @@ Before you start using PFQ, please read the [Getting Started Guide](https://gith
 
 Kernel space
 
-* The kernel module
+* [PFQ Kernel Module](https://github.com/pfq/PFQ/wiki/PFQ-Kernel-Module)
 
 User space
 
