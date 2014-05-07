@@ -1,10 +1,19 @@
 This guide covers the following topics:
 
-1. HW and SW Requirements.
-2. Obtaining source codes.
-3. Step-by-step instructions for setting up the software.
+1. What is PFQ.
+2. HW and SW Requirements.
+3. Obtaining source codes.
+4. Step-by-step instructions for setting up the software.
 
 ***
+
+## What is PFQ
+
+PFQ is a multi-language network monitoring framework designed for the Linux Kernel 3.x. It is highly optimized for multi-core processors, as well as for network devices equipped with multiple hardware queues (i.e. Intel 82599 10G).
+
+PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11 and Haskell languages.
+
+It works with vanilla drivers and provides a script (pfq-omatic) designed to obtain accelerated versions of the drivers away from their source codes.
 
 ## HW and SW Requirements
 
