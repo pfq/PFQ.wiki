@@ -25,7 +25,7 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 
 ## Obtaining source codes
 
-You can clone the source codes from the github repository at [https://github.com/pfq/PFQ.git](https://github.com/pfq/PFQ.git).
+You can clone the source codes from the github repository with: git clone [https://github.com/pfq/PFQ.git](https://github.com/pfq/PFQ.git).
 
 The _master_ is the stable branch, while the _experimental_ is the branch of the most recent version (possibly untested).
 
