@@ -22,14 +22,18 @@ User space
     * C library (API)
     * C++11 library (API)
     * Haskell library (API) 
-* Pfq-lang
-    * pfq-lang C++11 eDSL.
-    * pfq-lang Haskell eDSL.
+
+Pfq-lang
+
+* pfq-lang eDSL (C++11/14)
+* pfq-lang eDLS (Haskell)
 
 Examples
-    * pfq-counter
+
+* pfq-counter
 
 Tools
 
 * Accelerated drivers and the pfq-omatic
 * The irq-affinity
+
