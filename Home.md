@@ -21,10 +21,10 @@ User space
     * C++11 library (API)
     * Haskell library (API) 
 
-Pfq-lang
+Q-lang
 
-* pfq-lang eDSL (C++11/14)
-* pfq-lang eDLS (Haskell)
+* Q-lang eDSL for C++11/14
+* Q-lang eDLS for Haskell
 
 Examples
 
