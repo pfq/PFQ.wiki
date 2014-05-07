@@ -1,2 +1,3 @@
-### Module architecture
+### Architecture
 ### Module parameters
+### Performance
