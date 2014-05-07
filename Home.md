@@ -25,7 +25,11 @@ User space
 * Pfq-lang
     * pfq-lang C++11 eDSL.
     * pfq-lang Haskell eDSL.
-* Examples
+
+Examples
     * pfq-counter
-* Accelerated drivers and the pfq-omatic tool
-* The irq-affinity tool
+
+Tools
+
+* Accelerated drivers and the pfq-omatic
+* The irq-affinity
