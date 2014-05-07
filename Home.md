@@ -16,15 +16,17 @@ Kernel space
 
 User space
 
-* Libraries (API)
+* Library design
+
+* API
     * [C Library](http://pfq.github.io/PFQ/api/c/html/index.html)
     * [C++11 Library](http://pfq.github.io/PFQ/api/cpp/html/index.html)
     * [Haskell Library](http://pfq.github.io/PFQ/api/haskell/index.html)
 
 Q-lang
 
-* Q-lang eDSL for C++11/14
-* Q-lang eDLS for Haskell
+* eDSL for C++11/14
+* eDLS for Haskell
 
 Examples
 
