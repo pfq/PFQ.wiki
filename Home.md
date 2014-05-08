@@ -1,3 +1,5 @@
+![pfq-logo](http://pfq.github.io/PFQ/images/pfq-logo.png)
+
 # PFQ
 
 PFQ is a network monitoring framework designed for the Linux kernel that allows efficient packet capture, in-kernel aggregation, functional processing and packet steering across sockets.
