@@ -19,17 +19,17 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 * Linux kernel 3.0 or higher.
 * Kernel headers, required to compile modules for your kernel.
 * A gcc compiler, the one used to compile the kernel in use.
-* A g++ compiler (g++-4.7, clang-3.3, or higher), required to compile the user-space tools and applications.
+* A g++ compiler (g++-4.7, clang-3.3, or higher), required to compile user-space tools and applications.
 * Haskell-platform: to compile user-space tools.
-* CMake and make tools.
+* CMake and make.
 
 ## Obtaining source codes
 
-You can clone the source codes from the github repository with:
+You can clone the source codes from the github repository with The following line:
  
 `git clone https://github.com/pfq/PFQ.git`
 
-The _master_ is the stable branch, while the _experimental_ is the branch of the most recent version (possibly untested).
+_master_ is the stable branch, while _experimental_ is the branch of the most recent version (possibly untested).
 
 ## Step-by-step instructions for setting up the software
 
