@@ -2,17 +2,15 @@
 
 ![architecture](http://pfq.github.io/PFQ/images/architecture.png)
 
-PFQ is a Linux Kernel module for packet capture and functional processing, designed to be efficient on multi-core architectures.
+PFQ is a Linux Kernel module for packet capture and functional processing designed to be efficient on multi-core architectures.
 
-PFQ is able to capture registering as a network sniffer (as PF_PACKET), or directly from accelerated drivers obtained by simply recompiling the source codes though the _pfq-omatic_ script. 
+PFQ is able to capture packets registering as a network sniffer (as PF_PACKET), or directly from accelerated drivers obtained by simply recompiling the source codes through the _pfq-omatic_ script. 
 
-It's architectures takes advantage of different queues:
+It's architectures takes advantage of the following queues:
 
-* per-core prefetch queues to amortize atomic operations.
-* per-core batch queues to increase the cache-friendness.
-* lock-free SPSP queues, with reduced traffic of choerence between cores.
+* per-core pre-fetch and batch queues to increase the cache-friendness.
+* lock-free SPSP queues, with reduced traffic of coherence between cores.
 * lock-free MPSP queues, with amortized atomic operations.
-
 
 ### Module parameters
 
@@ -40,13 +38,14 @@ parm:           vl_untag: Enable vlan untagging (default=0) (int)
 
 ### Performance
 
-PFQ provides simlar performance to those of PF_RING-DNA and Netmap, while maintaining the total flexibility of the software and being full compatibility with a plethora of device drivers.
+PFQ provides comparable performance to those of PF_RING-DNA and Netmap, while maintaining the total flexibility of the software and being fully compliant with a plethora of device drivers.
 
-Software acceleration is done by overloading certain kernel symbols at compile time and providing more efficient implementations. PFQ takes advandage of:
+Software acceleration is done by overloading certain kernel symbols at compile time and providing more efficient implementations. 
+
+PFQ takes advantage from:
 
 * a total lock-free architecture on the fast-data path.
 * efficient queues, with amortized atomic operations.
-* reduced traffic of choerence amongs cores.
+* reduced traffic of coherence among cores.
 * cache-line aligned sparse counters.
-
-
+* sk_buff recycler.
