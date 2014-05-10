@@ -8,14 +8,11 @@ PFQ is able to capture as a network sniffer (as PF_PACKET), or through accelerat
 
 ### Module parameters
 
-`filename:       /root/GitHub/PFQ/kernel/./pfq.ko
-
-`description:    Network Monitoring Framework for Multi-core Architectures
-
-`author:         Nicola Bonelli <nicola.bonelli@cnit.it>
-
-`license:        GPL
-
+```
+filename:       /root/GitHub/PFQ/kernel/./pfq.ko
+description:    Network Monitoring Framework for Multi-core Architectures
+author:         Nicola Bonelli <nicola.bonelli@cnit.it>
+license:        GPL
 depends:        
 vermagic:       3.13-1-amd64 SMP mod_unload modversions 
 parm:           direct_capture: Direct capture packets: (0 default) (int)
@@ -31,6 +28,6 @@ parm:           batch_len: Tx batch queue length (int)
 parm:           recycle_len: Recycle skb list (default=16384) (int)
 parm:           flow_control: Flow control value (default=0) (int)
 parm:           vl_untag: Enable vlan untagging (default=0) (int)
-
+```
 
 ### Performance
