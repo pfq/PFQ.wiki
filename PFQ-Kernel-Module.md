@@ -2,5 +2,10 @@
 
 ![architecture](http://pfq.github.io/PFQ/images/architecture.png)
 
+PFQ is a Linux Kernel module for packet capture and functional processing, designed to be efficient on multi-core architectures. It's lock-less architecture provides performance similar to those of its competitors PF_RING-DNA and Netmap, while maintaining total flexibility of the software, and the full compatibility with a plethora of device drivers.
+
+PFQ is able to capture as a network sniffer, or through accelerated drivers obtained by simply recompiling the source codes though the _pfq-omatic_ script.
+  
+
 ### Module parameters
 ### Performance
