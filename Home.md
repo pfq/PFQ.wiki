@@ -23,7 +23,7 @@ User space
     * [C++11 Library](http://pfq.github.io/PFQ/api/cpp/html/index.html)
     * [Haskell Library](http://pfq.github.io/PFQ/api/haskell/index.html)
 
-Q-lang
+Q-Lang
 
 * eDSL for C++11
 * eDLS for Haskell
