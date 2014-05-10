@@ -4,9 +4,9 @@
 
 PFQ is a Linux Kernel module for packet capture and functional processing designed to be efficient on multi-core architectures.
 
-PFQ is able to capture packets registering as a network sniffer (as PF_PACKET), or receiving directly from accelerated network drivers obtained by recompiling the source codes through the _pfq-omatic_ script. 
+PFQ is able to capture packets by registering as a network sniffer (as PF_PACKET), or through accelerated drivers obtained by recompiling the source codes through the _pfq-omatic_ script. 
 
-It's architectures is made up of the following queues:
+It's architecture is made up of the following queues:
 
 * per-core pre-fetch and batch queues, to increase the cache-friendness.
 * lock-free SPSP queues, with reduced traffic of coherence between cores.
@@ -38,7 +38,7 @@ parm:           vl_untag: Enable vlan untagging (default=0) (int)
 
 ### Performance
 
-PFQ provides similar performance to those of PF_RING-DNA and Netmap, while maintaining the total flexibility of the software and being fully compliant with a plethora of device drivers.
+PFQ provides similar performance to those of PF_RING-DNA and Netmap, while maintaining the total flexibility of the software and the full compatibility with a plethora of device drivers.
 
 Software acceleration is done by overloading certain kernel symbols at compile time with more efficient implementations. 
 
@@ -49,4 +49,4 @@ PFQ takes advantage from:
 * reduced traffic of coherence among cores.
 * zero false-sharing.
 * sparse counters.
-* sk_buff recycler.
+* ad-hoc socket buffer allocator.
