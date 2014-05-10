@@ -25,7 +25,7 @@ User space
 
 Q-lang
 
-* eDSL for C++11/14
+* eDSL for C++11
 * eDLS for Haskell
 
 Examples
