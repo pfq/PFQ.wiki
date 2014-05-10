@@ -40,12 +40,13 @@ parm:           vl_untag: Enable vlan untagging (default=0) (int)
 
 PFQ provides similar performance to those of PF_RING-DNA and Netmap, while maintaining the total flexibility of the software and being fully compliant with a plethora of device drivers.
 
-Software acceleration is done by overloading certain kernel symbols at compile time and providing more efficient implementations. 
+Software acceleration is done by overloading certain kernel symbols at compile time with more efficient implementations. 
 
 PFQ takes advantage from:
 
 * a total lock-free architecture on the fast-data path.
-* efficient queues, with amortized atomic operations.
+* efficient queues with amortized atomic operations.
 * reduced traffic of coherence among cores.
-* cache-line aligned sparse counters.
+* zero false-sharing.
+* sparse counters.
 * sk_buff recycler.
