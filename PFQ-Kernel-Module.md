@@ -38,7 +38,7 @@ parm:           vl_untag: Enable vlan untagging (default=0) (int)
 
 ### Performance
 
-PFQ provides comparable performance to those of PF_RING-DNA and Netmap, while maintaining the total flexibility of the software and being fully compliant with a plethora of device drivers.
+PFQ provides similar performance to those of PF_RING-DNA and Netmap, while maintaining the total flexibility of the software and being fully compliant with a plethora of device drivers.
 
 Software acceleration is done by overloading certain kernel symbols at compile time and providing more efficient implementations. 
 
