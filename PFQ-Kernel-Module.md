@@ -24,7 +24,7 @@ vermagic:       3.13-1-amd64 SMP mod_unload modversions
 parm:           direct_capture: Direct capture packets: (0 default) (int)
 parm:           capture_incoming: Capture incoming packets: (1 default) (int)
 parm:           capture_outgoing: Capture outgoing packets: (0 default) (int)
-parm:           capture_loopback: Capture lookback packets: (0 default) (int)
+parm:           capture_loopback: Capture loopback packets: (0 default) (int)
 parm:           cap_len: Default capture length (bytes) (int)
 parm:           max_len: Maximum transmission length (bytes) (int)
 parm:           rx_queue_slots: Rx Queue slots (default=131072) (int)
