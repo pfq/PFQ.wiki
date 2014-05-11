@@ -34,7 +34,7 @@ Examples
 
 Tools
 
-* Accelerated drivers and the pfq-omatic
+* pfq-omatic
 * The irq-affinity
 
 [Release Note](https://github.com/pfq/PFQ/wiki/Release-Notes)
