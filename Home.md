@@ -34,7 +34,7 @@ Examples
 
 Tools
 
-* pfq-omatic
+* [pfq-omatic](https://github.com/pfq/PFQ/wiki/pfq-omatic)
 * The irq-affinity
 
 [Release Note](https://github.com/pfq/PFQ/wiki/Release-Notes)
