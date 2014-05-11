@@ -14,9 +14,7 @@ Kernel space
 
 * [PFQ Kernel Module](https://github.com/pfq/PFQ/wiki/PFQ-Kernel-Module)
 
-User space
-
-* [Libraries](https://github.com/pfq/PFQ/wiki/PFQ-Libraries)
+User space libraries
 
 * API
     * [C Library](http://pfq.github.io/PFQ/api/c/html/index.html)
