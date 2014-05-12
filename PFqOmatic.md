@@ -15,7 +15,7 @@ root # cd ixbge/src
 root # pfq-omatic
 [PFQ] pfq-omatic: v3.0
 [PFQ] using /opt/PFQ/kernel/Module.symvers file (most recent)
-[PFQ] ./ixgbe_main.c is already patched :)
+[PFQ] patching ./ixgbe_main.c
 [PFQ] compiling: make -j6...
 make -C /lib/modules/3.12-1-amd64/build SUBDIRS=/opt/ixgbe-3.21.2/src modules
 make[1]: Entering directory `/usr/src/linux-headers-3.12-1-amd64'
