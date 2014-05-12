@@ -1,16 +1,19 @@
 ## pfq-omatic script
 
-_Pfq-omatic_ is a Haskell script that can be used to compile source codes of network device drivers and obtain PFQ aware versions. By overloading symbols at compile time, _pfq-omatic_ enables:
+_Pfq-omatic_ is a Haskell script that can be used to compile source codes of network device drivers and obtain versions specialized for PFQ. By overloading symbols at compile time, _pfq-omatic_ enables drivers to:
 
-* drivers to send packets directly to PFQ, which is then interposed between network driver and the Linux kernel.
-* drivers to exploit the ad-hoc socket buffer allocator.
-* software accelerations.
+* exploit the PFQ ad-hoc socket buffer allocator. 
+* achieve performance improvements (e.g. wost-cast linespeed of Intel 10Gbit adapters).
+* send packets directly to PFQ.
+    * PFQ is then interposed between the network device driver and the Linux kernel.
+    * Functional computation can act a firewall, router, switch etc. (hybrid SDN/SDM). 
 
-## Example:
+
+## pfq-omatic session
 
 ```
-cd ixbge
-pfq-omatic
+root # cd ixbge/src
+root # pfq-omatic
 [PFQ] pfq-omatic: v3.0
 [PFQ] using /opt/PFQ/kernel/Module.symvers file (most recent)
 [PFQ] ./ixgbe_main.c is already patched :)
