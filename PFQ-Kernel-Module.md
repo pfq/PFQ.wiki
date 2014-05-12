@@ -4,7 +4,7 @@
 
 PFQ is a Linux Kernel module for packet capture and functional processing designed to be efficient on multi-core architectures.
 
-PFQ works by registering itself as network sniffer (as PF_PACKET), or through accelerated drivers obtained by recompiling the source codes with [_pfq-omatic_](https://github.com/pfq/PFQ/wiki/pfq-omatic) script. 
+PFQ works by registering itself as network sniffer (as PF_PACKET), or through accelerated drivers obtained by recompiling the source codes with [_pfq-omatic_](https://github.com/pfq/PFQ/wiki/PFqOmatic) script. 
 
 It's architecture is made up of the following queues:
 
