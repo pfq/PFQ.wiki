@@ -24,7 +24,7 @@ User space libraries
 Q-Lang
 
 * [eDSL for C++11](http://pfq.github.io/PFQ/lang/cpp/html/index.html)
-* eDLS for Haskell
+* [eDLS for Haskell](http://pfq.github.io/PFQ/lang/haskell/html/index.html)
 
 Examples
 
