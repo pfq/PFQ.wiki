@@ -8,8 +8,7 @@ _Pfq-omatic_ is a Haskell script that can be used to compile source codes of net
 
 PFQ is then interposed between the network device driver and the network stack of the Linux kernel. In this vein, functional computations can process packets, dispatch them the sockets, forward them to network devices or to the Linux kernel, on per-packet-basis.
 
-Functional computations can implement a firewall, a switched node, or early stages computation for network monitoring applications (SDN).
-
+Functional computations can be used to implement a simple firewall, a switched node, early stages computations for network monitoring applications, or a combination of the preceding.
 
 ## pfq-omatic session
 
