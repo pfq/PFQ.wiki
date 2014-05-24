@@ -2,14 +2,14 @@
 
 ![architecture](http://pfq.github.io/PFQ/images/architecture.png)
 
-PFQ is a Linux Kernel module for packet capture and functional processing designed to be efficient on multi-core architectures.
+PFQ is a Linux Kernel module for packet capture and in-kernel functional processing designed to be efficient on multi-core architectures.
 
-PFQ works by registering itself as network sniffer (as PF_PACKET), or through accelerated drivers obtained by recompiling the source codes with [_pfq-omatic_](https://github.com/pfq/PFQ/wiki/PFqOmatic) script. 
+PFQ works by registering itself as a network sniffer (as PF_PACKET), or through accelerated drivers obtained by recompiling the source codes with [_pfq-omatic_](https://github.com/pfq/PFQ/wiki/PFqOmatic) script. 
 
 The architecture, based on lock-less algorithms, benefits from the following queues:
 
 * per-core pre-fetch and batch queues, to increase the cache-friendness.
-* lock-free SPSP queues, with reduced traffic of coherence between cores.
+* lock-free SPSP queues, with reduced traffic of coherence among cores.
 * lock-free MPSP queues, with amortized atomic operations.
 
 ### Module parameters
@@ -40,14 +40,14 @@ parm:           vl_untag: Enable vlan untagging (default=0) (int)
 
 PFQ provides similar performance to those of PF_RING-DNA and Netmap, while maintaining the total flexibility of the software and the full compatibility with a plethora of device drivers.
 
-Software acceleration is achieved by overloading certain kernel symbols at compile and replacing them with more efficient implementations. Additional information is available in the section [_pfq-omatic_](https://github.com/pfq/PFQ/wiki/pfq-omatic). 
+The software acceleration is achieved by overloading certain kernel symbols at compile with more efficient implementations. Additional information is available in the section [_pfq-omatic_](https://github.com/pfq/PFQ/wiki/pfq-omatic). 
 
 PFQ takes advantage from:
 
 * a total lock-free architecture on the fast-data path.
-* efficient queues handling with amortized atomic operations.
+* efficient queues implementations with amortized atomic operations.
 * reduced traffic of coherence among cores.
 * ad-hoc socket buffer allocator.
 * zero false-sharing.
-* sparse counters.
+* lightweight sparse counters.
 
