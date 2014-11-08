@@ -11,7 +11,7 @@ This script allows:
 ## Command line options
 
 ```
-pfq-load --help
+# pfq-load --help
 pfq-load 3.7
 
 pfq-load [OPTIONS] [ITEM]
