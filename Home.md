@@ -33,7 +33,7 @@ Examples
 Tools
 
 * [pfq-omatic](https://github.com/pfq/PFQ/wiki/PFqOmatic)
-* pfq-load
+* [pfq-load](https://github.com/pfq/PFQ/wiki/PFqLoad)
 * irq-affinity
 * pfqd
 
