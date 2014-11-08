@@ -80,7 +80,7 @@ Currently, the following components and tools are part of the framework:
 * pfq.ko
 * pfq-clib
 * pfq-cpplib
-* Haskell-lib
+* pfq-haskell-lib
 * irq-affinity
 * pfq-counters
 * pfq-omatic
