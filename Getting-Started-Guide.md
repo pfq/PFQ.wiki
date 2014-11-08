@@ -31,8 +31,7 @@ You can clone the source codes from the github repository with The following lin
 
 _master_ is the stable branch, while _experimental_ is the branch of the most recent version (possibly untested).
 
-## Step-by-step instructions for setting up the software
-
+## Library dependencies
 1. Before installing the framework, ensure the following Haskell libraries are installed:
 
 * cmdargs
@@ -49,7 +48,9 @@ _master_ is the stable branch, while _experimental_ is the branch of the most re
 * mtl
 * split
 
-You can use the cabal tool to install them.
+You can use the cabal tool to install them. More information on cabal are available here: [https://www.haskell.org/cabal/download.html](https://www.haskell.org/cabal/download.html).
+
+## Step-by-step instructions for setting up the software
 
 2. From the base directory launch the following command:
 
