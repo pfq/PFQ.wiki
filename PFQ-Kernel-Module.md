@@ -6,33 +6,25 @@ PFQ is a Linux Kernel module for packet capture and in-kernel functional process
 
 PFQ works by registering itself as a network sniffer (as PF_PACKET), or through accelerated drivers obtained by recompiling the source codes by [_pfq-omatic_](https://github.com/pfq/PFQ/wiki/PFqOmatic) script. 
 
-The PFQ architecture benefits from the following lockfree queues:
-
-* Lock-free SPSP queues, with reduced traffic coherence among cores.
-* Lock-free MPSP queues, with amortized atomic operations.
-* Per-core pre-fetch and batch queues that increase the cache-friendness.
-
 ### Module parameters
 
 ```
-filename:       /root/GitHub/PFQ/kernel/./pfq.ko
+filename:       /opt/PFQ/kernel/./pfq.ko
 description:    Network Monitoring Framework for Multi-core Architectures
-author:         Nicola Bonelli <nicola.bonelli@cnit.it>
+author:         Nicola Bonelli <nicola@pfq.io>
 license:        GPL
-depends:        
-vermagic:       3.13-1-amd64 SMP mod_unload modversions 
+depends:        crc16
+vermagic:       3.16-2-amd64 SMP mod_unload modversions
 parm:           direct_capture: Direct capture packets: (0 default) (int)
 parm:           capture_incoming: Capture incoming packets: (1 default) (int)
 parm:           capture_outgoing: Capture outgoing packets: (0 default) (int)
-parm:           capture_loopback: Capture loopback packets: (0 default) (int)
 parm:           cap_len: Default capture length (bytes) (int)
 parm:           max_len: Maximum transmission length (bytes) (int)
 parm:           rx_queue_slots: Rx Queue slots (default=131072) (int)
 parm:           tx_queue_slots: Tx Queue slots (default=131072) (int)
-parm:           prefetch_len: Rx prefetch queue length (int)
+parm:           prefetch_len: Rx pre-fetch queue length (int)
 parm:           batch_len: Tx batch queue length (int)
-parm:           recycle_len: Recycle skb list (default=16384) (int)
-parm:           flow_control: Flow control value (default=0) (int)
+parm:           recycle_len: Recycle skb list (default=4096) (int)
 parm:           vl_untag: Enable vlan untagging (default=0) (int)
 ```
 
@@ -44,9 +36,9 @@ The software acceleration is achieved by overloading certain kernel symbols at c
 
 PFQ takes advantage from:
 
-* a total lock-free architecture on the fast-data path.
-* efficient queues implementations with amortized atomic operations.
-* reduced traffic of coherence among cores.
-* ad-hoc socket buffer memory allocator.
-* lightweight sparse counters.
-* zero false-sharing.
+* A total lock-free architecture on the fast-data path.
+* Efficient queues implementations with amortized atomic operations.
+* Reduced traffic of coherence among cores.
+* Ad-hoc socket buffer memory allocator.
+* Lightweight sparse counters.
+* No false-sharing.
