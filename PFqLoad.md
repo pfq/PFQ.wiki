@@ -1,6 +1,6 @@
 ## pfq-load script
 
-_Pfq-load_ is a Haskell script that can be used load PFQ kernel module and related _pfq-omatized_ device drivers.
+`pfq-load` is a Haskell script that can be used load PFQ kernel module and related _pfq-omatized_ device drivers.
 This script allows:
 
 * to choose the algorithm used to distribute IRQ (from those available).
