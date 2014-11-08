@@ -33,19 +33,24 @@ _master_ is the stable branch, while _experimental_ is the branch of the most re
 
 ## Step-by-step instructions for setting up the software
 
-1. Compile and install the kernel module.
+1. Before installing the framework, ensure the following Haskell libraries are installed:
 
-`cd kernel && make && make install`
+* cmdargs
+* data-default
+* filepath
+* directory
+* process
+* daemons
+* unix
+* hslogger
+* ansi-terminal
+* regex-posix
+* semigroups
+* mtl
+* split
 
-2. Compile user-space libraries.
+You can use the cabal tool to install them.
 
-`cd user/C && cmake . && make && make install`
+2. From the base directory launch the following command:
 
-3. Compile user-space tools.
-
-`cd user/test && cmake . && make`
-
-`cd user/tools && cmake . && make`
-
-`cd user/Haskell && make`
-
+runhaskell Build.hs install
