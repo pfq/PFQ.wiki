@@ -77,8 +77,8 @@ Alternatively, you can specify the list of components you want to build from the
 * pfq-clib
 * pfq-cpplib
 * Haskell-lib
-* pfq-counters
 * irq-affinity
+* pfq-counters
 * pfq-omatic
 * pfq-load
 * pfqd
