@@ -69,7 +69,7 @@ Please ensure you have ~/cabal/bin in your PATH.
 
 `runhaskell Build.hs install`
 
-The command will configure, build and install the PFQ framework satisfying the correct dependencies and the right build order of the various components. 
+The command will configure, build and install the PFQ framework satisfying the dependencies and the correct build order of the various components. 
 
 Alternatively, you can specify the list of components you want to build from the command line. The following command shows the list of targets available:
 
