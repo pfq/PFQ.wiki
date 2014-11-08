@@ -35,5 +35,6 @@ Tools
 * [pfq-omatic](https://github.com/pfq/PFQ/wiki/PFqOmatic)
 * pfq-load
 * irq-affinity
+* pfqd
 
 [Release Note](https://github.com/pfq/PFQ/wiki/Release-Notes)
