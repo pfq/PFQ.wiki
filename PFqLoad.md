@@ -33,7 +33,7 @@ Common flags:
 `pfq-load` takes a configuration file, usually stored in ~/pfq.conf.
 Such a file specifies the paths where binaries are stored, as well as, the options required to load the kernel modules and setup the optimal configuration.
 
-The following example shows a typical configuration for the Intel ixgbe device driver.
+The following example shows a typical configuration for the **Intel** **ixgbe** device driver.
 
 ```
 #
