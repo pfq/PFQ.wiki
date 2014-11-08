@@ -42,6 +42,7 @@ Before installing the framework, ensure the following Haskell libraries are inst
 * unix
 * process
 * daemons
+* network
 * cmdargs
 * hslogger
 * ansi-terminal
@@ -51,6 +52,7 @@ Before installing the framework, ensure the following Haskell libraries are inst
 * semigroups
 * mtl
 * regex-posix
+* bytestring
 * split
 
 You can use the cabal tool to install them. More information on cabal are available here: [https://www.haskell.org/cabal/download.html](https://www.haskell.org/cabal/download.html).
