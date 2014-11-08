@@ -3,7 +3,8 @@
 `pfq-load` is a Haskell script that can be used load PFQ kernel module and related _pfq-omatized_ device drivers.
 This script allows:
 
-* to choose the algorithm used to distribute IRQ (from those available).
+* to choose the algorithm used to distribute IRQ.
+  Available algorithms are: naive, round-robin, even, odd, all-in:id, comb:id
 * to specify the first core used by IRQ affinity.
 * to exclude cores from IRQ affinity.
 * to specify the number of hardware queues in use. 
