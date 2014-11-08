@@ -33,3 +33,13 @@
 ## PFQ 3.5
 
  * Few bugs and kernel panic fixed.
+
+## PFQ 3.6
+
+ * Group control access refactoring.
+ * Policies enhanced by socket ownership.
+ * BPF extended to newer kernels.
+
+## PFQ 3.7
+
+ * pfq-load utility added.
