@@ -3,7 +3,9 @@ This guide covers the following topics:
 1. What is PFQ.
 2. HW and SW Requirements.
 3. Obtaining source codes.
-4. Step-by-step instructions for setting up the software.
+4. Library dependencies.
+5. Build the software.
+6. Software components. 
 
 ***
 
@@ -65,13 +67,15 @@ Please ensure you have ~/cabal/bin in your PATH.
 
 `runhaskell Build.hs install`
 
-The command will configure, build and install all the PFQ components satisfying the correct dependencies and the right build order. 
+The command will configure, build and install the PFQ framework satisfying the correct dependencies and the right build order of the various components. 
 
-Alternatively, you can specify the list of components you want to build from the command line. The following command shows the list of components (targets) available:
+Alternatively, you can specify the list of components you want to build from the command line. The following command shows the list of targets available:
 
 `runhaskell Build.hs show`
 
-## List of components
+## Software Components
+
+Currently, the following components and tools are part of the framework:
 
 * pfq.ko
 * pfq-clib
