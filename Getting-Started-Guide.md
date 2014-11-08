@@ -57,7 +57,9 @@ In addition, we suggest to update cabal to the most recent version with:
 
 `cabal install cabal-install`
 
-## Step-by-step instructions for setting up the software
+Please ensure you have ~/cabal/bin in your PATH.
+
+## Build the software
 
 2. From the base directory launch the following command:
 
@@ -65,4 +67,21 @@ In addition, we suggest to update cabal to the most recent version with:
 
 The command will configure, build and install all the PFQ components satisfying the correct dependencies and the right build order. 
 
+Alternatively, you can specify the list of components you want to build. The following command shows the list of component available:
+
+`runhaskell Build.hs show`
+
+The following software components are available:
+
+* pfq.ko
+* pfq-clib
+* pfq-cpplib
+* Haskell-lib
+* pfq-counters
+* irq-affinity
+* pfq-omatic
+* pfq-load
+* pfqd
+* C/C++-test
+* C/C++-tools
  
