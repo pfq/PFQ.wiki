@@ -55,7 +55,7 @@ Before installing the framework, ensure the following Haskell libraries are inst
 * bytestring
 * split
 
-You can use the cabal tool to install them. More information on cabal are available here: [https://www.haskell.org/cabal/download.html](https://www.haskell.org/cabal/download.html).
+You can use the cabal tool to install them. More information on cabal are available at: [https://www.haskell.org/cabal/download.html](https://www.haskell.org/cabal/download.html).
 
 In addition, we suggest to update cabal to the most recent version with:
 
@@ -69,15 +69,19 @@ Please ensure you have ~/cabal/bin in your PATH.
 
 `runhaskell Build.hs install`
 
-The command will configure, build and install the PFQ framework satisfying the dependencies and the correct build order of the various components. 
+The command will configure, build and install the PFQ framework satisfying the dependencies and the correct order of build of the various components. 
 
 Alternatively, you can specify the list of components you want to build from the command line. The following command shows the list of targets available:
 
 `runhaskell Build.hs show`
 
+Example:
+
+`runhaskell Build.hs install pfq.ko pfqd`
+
 ## Software Components
 
-Currently, the following components and tools are part of the framework:
+The following components are currently part of the framework:
 
 * pfq.ko
 * pfq-clib
