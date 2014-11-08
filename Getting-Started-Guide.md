@@ -3,7 +3,7 @@ This guide covers the following topics:
 1. What is PFQ.
 2. HW and SW Requirements.
 3. Obtaining source codes.
-4. Library dependencies.
+4. Satisfy library dependencies.
 5. Build the software.
 6. Software components. 
 
@@ -25,7 +25,7 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 * Haskell-platform: to compile user-space tools.
 * CMake and make.
 
-## Obtaining source codes
+## Obtaining Source Codes
 
 You can clone the source codes from the github repository with The following line:
  
@@ -33,7 +33,7 @@ You can clone the source codes from the github repository with The following lin
 
 _master_ is the stable branch, while _experimental_ is the branch of the most recent version (possibly untested).
 
-## Library dependencies
+## Satisfy Library Dependencies
 
 Before installing the framework, ensure the following Haskell libraries are installed:
 
