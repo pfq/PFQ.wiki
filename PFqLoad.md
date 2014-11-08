@@ -79,7 +79,7 @@ Config
 
 ## Example
 
-Configure the system using 3 hardware queues:
+Configure the system to use 3 hardware queues:
 
 ```
 root :: ~ -> pfq-load -q 3
