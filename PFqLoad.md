@@ -76,3 +76,43 @@ Config
     ]
 }
 ```
+
+## Example
+
+Configure the system using 3 hardware queues:
+
+```
+root :: ~ -> pfq-load -q 3
+Unloading ixgbe...
+-> /sbin/rmmod ixgbe
+Unloading pfq...
+-> /sbin/rmmod pfq
+Loading /opt/PFQ/kernel/pfq.ko...
+-> /sbin/insmod /opt/PFQ/kernel/pfq.ko direct_capture=1 capture_incoming=0 prefetch_len=8 recycle_len=16000
+Unloading vanilla/standard drivers...
+Loading /opt/ixgbe/src/ixgbe.ko...
+-> /sbin/insmod /opt/ixgbe/src/ixgbe.ko LRO=0,0 DCA=1,1 AtrSampleRate=0,0 RSS=3,3
+Activating eth2...
+-> /sbin/ifconfig eth2 up
+Disabling flow control for eth2...
+-> /sbin/ethtool -A eth2 autoneg off rx off tx off
+Setting speed (10000) for eth2...
+-> /sbin/ethtool -s eth2 speed 10000 duplex full
+Activating eth3...
+-> /sbin/ifconfig eth3 up
+Disabling flow control for eth3...
+-> /sbin/ethtool -A eth3 autoneg off rx off tx off
+Setting speed (10000) for eth3...
+-> /sbin/ethtool -s eth3 speed 10000 duplex full
+Setting irq affinity...
+-> irq-affinity -f 0  -a round-robin -m TxRx eth2 eth3
+Setting binding for device eth2 (Just TxRx):
+   irq 90 -> core 0
+   irq 91 -> core 1
+   irq 92 -> core 2
+Setting binding for device eth3 (Just TxRx):
+   irq 94 -> core 3
+   irq 95 -> core 4
+   irq 96 -> core 5
+PFQ ready.
+```
