@@ -27,3 +27,52 @@ Common flags:
   -V --version          Print version information
      --numeric-version  Print just the version number
 ```
+
+## Config file
+
+`pfq-load` takes a configuration file, usually stored in ~/pfq.conf.
+Such a configuration file specifies the paths where binaries are stored, as well as, the options required to setup the optimal configuration.
+
+The following example shows a configuration for the Intel ixgbe device drivers.
+
+```
+#
+# PFQ config file
+#
+
+Config
+{
+    pfq_module   = "/opt/PFQ/kernel/pfq.ko",
+
+    pfq_options  = [ "direct_capture=1", "capture_incoming=0", "prefetch_len=8", "recycle_len=16000" ],
+
+    exclude_core = [],
+
+    irq_affinity = "round-robin",
+
+    drivers =
+    [
+        Driver
+        {
+            drvmod  = "/opt/ixgbe/src/ixgbe.ko",
+            drvopt  = [ "LRO=0,0", "DCA=1,1", "AtrSampleRate=0,0" ],
+
+            devices =
+            [
+               Device
+               {
+                   devname  = "eth2",
+                   devspeed = Just 10000,
+                   flowctrl = No
+               },
+               Device
+               {
+                   devname  = "eth3",
+                   devspeed = Just 10000,
+                   flowctrl = No
+               }
+            ]
+        }
+    ]
+}
+```
