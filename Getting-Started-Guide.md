@@ -67,11 +67,11 @@ Please ensure you have ~/cabal/bin in your PATH.
 
 The command will configure, build and install all the PFQ components satisfying the correct dependencies and the right build order. 
 
-Alternatively, you can specify the list of components you want to build. The following command shows the list of component available:
+Alternatively, you can specify the list of components you want to build from the command line. The following command shows the list of components (targets) available:
 
 `runhaskell Build.hs show`
 
-The following software components are available:
+## List of components
 
 * pfq.ko
 * pfq-clib
