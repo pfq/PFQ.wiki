@@ -53,4 +53,8 @@ You can use the cabal tool to install them.
 
 2. From the base directory launch the following command:
 
-runhaskell Build.hs install
+`runhaskell Build.hs install`
+
+The command will configure, build and install all the PFQ components satisfying the correct dependencies and the right build order. 
+
+ 
