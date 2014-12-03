@@ -72,14 +72,15 @@ Config
    3     | pfq-load -q3   |    14.8 Mpps           |  14.6 Mpps
    4     | pfq-load -q4   |    14.8 Mpps           |  14.4 Mpps
    
+
 ## Test Multi-thread
+
+The traffic is balanced across 3 user-space threads with the PFQ/lang function `steer_flow`. Additional steering functions are described in PFQ/lang wiki.
 
 * traffic generated: 60 bytes long UDP packets (+ethernet CRC), at 14.8Mpps
 * capture tool: user/tool/pfq-counters
 
 ### Command Line
-
-The traffic is balanced across 3 user-space threads with the PFQ/lang function `steer_flow`. Additional steering functions are described in PFQ/lang wiki.
 
 * Xeon processor: `pfq-counters -f steer_flow -c 64 -t 0.5.eth2 -t 0.4 -t 0.3`
 * i7 processor: `pfq-counters -f steer_flow -c 64 -t 0.3.eth2 -t 0.2 -t 0.1`
