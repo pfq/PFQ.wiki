@@ -82,14 +82,14 @@ The traffic is balanced across 3 user-space threads with the PFQ/lang function `
 
 ### Command Line
 
-* Xeon processor: `pfq-counters -f steer_flow -c 64 -t 0.5.eth2 -t 0.4 -t 0.3`
-* i7 processor: `pfq-counters -f steer_flow -c 64 -t 0.3.eth2 -t 0.2 -t 0.1`
+* Xeon processor: `pfq-counters -f steer_flow -c 64 -t 0.5.eth2 -t 0.4`
+* i7 processor: `pfq-counters -f steer_flow -c 64 -t 0.3.eth2 -t 0.2`
 
 
   RSS    |     setup      |   Capture speed (Xeon) | Capture Speed (i7)
 ---------|----------------|------------------------|------------
-   1     | pfq-load -q1   |                        |  5.44  Mpps  
-   2     | pfq-load -q2   |                        |  10.33 Mpps
-   3     | pfq-load -q3   |                        |  14.6 Mpps
-   4     | pfq-load -q4   |                        |  14.5 Mpps
+   1     | pfq-load -q1   |        5 Mpps          |  5.44  Mpps  
+   2     | pfq-load -q2   |       9.7 Mpps         |  10.33 Mpps
+   3     | pfq-load -q3   |       14.1 Mpps        |  14.6 Mpps
+   4     | pfq-load -q4   |       14.6 Mpps        |  14.5 Mpps
    
