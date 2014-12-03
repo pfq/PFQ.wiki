@@ -37,4 +37,8 @@ Tools
 * irq-affinity
 * pfqd
 
+Performance
+
+* Xeon
+
 [Release Note](https://github.com/pfq/PFQ/wiki/Release-Notes)
