@@ -1,33 +1,58 @@
-# Performance 
+# Description 
 
-In this page the performance of PFQ running on top of an Intel Xeon processor is reported.
+In this page we report the performance of PFQ running on top of an Intel Xeon processor.
 
-# Processor
+## Processor features
+
+Xeon X5650, 6 cores @ 2.66Ghz, 16GB RM, NIC Intel 10G 82599.
+
+## Software configuration
+
+The kernel module has been configured with the pfq.conf:
 
 ```
-processor	: 0
-vendor_id	: GenuineIntel
-cpu family	: 6
-model		: 44
-model name	: Intel(R) Xeon(R) CPU           X5650  @ 2.67GHz
-stepping	: 2
-microcode	: 0x15
-cpu MHz		: 1596.000
-cache size	: 12288 KB
-physical id	: 0
-siblings	: 6
-core id		: 0
-cpu cores	: 6
-apicid		: 0
-initial apicid	: 0
-fpu		: yes
-fpu_exception	: yes
-cpuid level	: 11
-wp		: yes
-flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid dca sse4_1 sse4_2 popcnt aes lahf_lm ida arat dtherm tpr_shadow vnmi flexpriority ept vpid
-bogomips	: 5333.34
-clflush size	: 64
-cache_alignment	: 64
-address sizes	: 40 bits physical, 48 bits virtual
-power management:
+Config
+{
+    pfq_module   = "/opt/PFQ/kernel/pfq.ko",
+
+    pfq_options  = [ "direct_capture=1", "capture_incoming=0", "batch_len=32", "recycle_len=256" ],
+
+    exclude_core = [],
+
+    irq_affinity = "round-robin",
+
+    drivers =
+    [
+        Driver
+        {
+            drvmod  = "/opt/ixgbe/src/ixgbe.ko",
+            drvopt  = [ "LRO=0,0", "DCA=1,1", "AtrSampleRate=0,0" ],
+
+            devices =
+            [
+               Device
+               {
+                   devname  = "eth2",
+                   devspeed = Just 10000,
+                   flowctrl = No,
+                   ethopt   = [("-G", "tx", 768),
+                               ("-C", "tx-frames-irq", 1024),
+                               ("-C", "rx-usecs", 50)]
+               },
+               Device
+               {
+                   devname  = "eth3",
+                   devspeed = Just 10000,
+                   flowctrl = No,
+                   ethopt   = [("-G", "tx", 768),
+                               ("-C", "tx-frames-irq", 1024),
+                               ("-C", "rx-usecs", 50)]
+               }
+            ]
+        }
+    ]
+}
 ```
+
+
+
