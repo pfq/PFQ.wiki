@@ -56,13 +56,16 @@ Config
 }
 ```
 
-## Results
+## Measurements
+
+* traffic generated: 64byte long UDP packets at 14.8Mpps
+* tool: user/tool/pfq-counter
 
 
- RSS     |   setup        |     test               |   performance 
----------|----------------|------------------------|-----------------
-   1     | pfq-laod -q1   | pfq -c 64 -t 0.5.eth2  |     5.72 Mpps
-   2     | pfq-laod -q2   | pfq -c 64 -t 0.5.eth2  |    10.6 Mpps
-   3     | pfq-laod -q3   | pfq -c 64 -t 0.5.eth2  |    14.8 Mpps
-   4     | pfq-laod -q4   | pfq -c 64 -t 0.5.eth2  |    14.8 Mpps
+ RSS     |   setup        |     test                        |   capture (Mpps) 
+---------|----------------|---------------------------------|-----------------
+   1     | pfq-laod -q1   | pfq-counters -c 64 -t 0.5.eth2  |     5.72 Mpps
+   2     | pfq-laod -q2   | pfq-counters -c 64 -t 0.5.eth2  |    10.6 Mpps
+   3     | pfq-laod -q3   | pfq-counters -c 64 -t 0.5.eth2  |    14.8 Mpps
+   4     | pfq-laod -q4   | pfq-counters -c 64 -t 0.5.eth2  |    14.8 Mpps
 
