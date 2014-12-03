@@ -61,8 +61,8 @@ Config
 
 ### Command Line
 
-* Xeon processor: pfq-counters -c 64 -t 0.5.eth2
-* i7 processor: pfq-counters -c 64 -t 0.3.eth2
+* Xeon processor: `pfq-counters -c 64 -t 0.5.eth2`
+* i7 processor: `pfq-counters -c 64 -t 0.3.eth2`
 
 
   RSS    |     setup      |   Capture speed (Xeon) | Capture Speed (i7)
