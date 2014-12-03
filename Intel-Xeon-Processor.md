@@ -8,7 +8,7 @@ Xeon X5650, 6 cores @ 2.66Ghz, 16GB RM, NIC Intel 10G 82599.
 
 ## Software configuration
 
-The kernel module has been configured with the pfq.conf:
+The kernel module has been configured with the following pfq.conf file:
 
 ```
 Config
@@ -53,6 +53,11 @@ Config
     ]
 }
 ```
+
+## Results
+
++---------------------+--------------------+-----------------+
+|   configuration     |     test           |     performance |
 
 
 
