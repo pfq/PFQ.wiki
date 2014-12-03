@@ -75,7 +75,7 @@ Config
 
 ## Test Multi-thread
 
-The traffic is balanced across 3 user-space threads with the PFQ/lang function `steer_flow`. Additional steering functions are described in PFQ/lang wiki.
+The traffic is balanced across w user-space threads with the PFQ/lang function `steer_flow`. Additional steering functions are described in PFQ/lang wiki.
 
 * traffic generated: 60 bytes long UDP packets (+ethernet CRC), at 14.8Mpps
 * capture tool: user/tool/pfq-counters
