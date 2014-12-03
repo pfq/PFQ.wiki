@@ -4,7 +4,7 @@ In this page we report the performance of PFQ running on top of an Intel Xeon pr
 
 ## Processor features
 
-Xeon X5650, 6 cores @ 2.66Ghz, 16GB RM, NIC Intel 10G 82599.
+Xeon X5650, 6 cores @2.66Ghz, 16GB RM, NIC Intel 10G 82599.
 
 ## Software configuration
 
@@ -40,15 +40,6 @@ Config
                    ethopt   = [("-G", "tx", 768),
                                ("-C", "tx-frames-irq", 1024),
                                ("-C", "rx-usecs", 50)]
-               },
-               Device
-               {
-                   devname  = "eth3",
-                   devspeed = Just 10000,
-                   flowctrl = No,
-                   ethopt   = [("-G", "tx", 768),
-                               ("-C", "tx-frames-irq", 1024),
-                               ("-C", "rx-usecs", 50)]
                }
             ]
         }
@@ -58,14 +49,13 @@ Config
 
 ## Measurements
 
-* traffic generated: 64byte long UDP packets at 14.8Mpps
-* tool: user/tool/pfq-counter
-
+* traffic generated: 69byte long UDP (+ethernet CRC) packets, at 14.8Mpps
+* capture tool: user/tool/pfq-counter
 
  RSS     |   setup        |     test                        |   capture (Mpps) 
 ---------|----------------|---------------------------------|-----------------
-   1     | pfq-laod -q1   | pfq-counters -c 64 -t 0.5.eth2  |     5.72 Mpps
-   2     | pfq-laod -q2   | pfq-counters -c 64 -t 0.5.eth2  |    10.6 Mpps
-   3     | pfq-laod -q3   | pfq-counters -c 64 -t 0.5.eth2  |    14.8 Mpps
-   4     | pfq-laod -q4   | pfq-counters -c 64 -t 0.5.eth2  |    14.8 Mpps
+   1     | pfq-load -q1   | pfq-counters -c 64 -t 0.5.eth2  |     5.72 Mpps
+   2     | pfq-load -q2   | pfq-counters -c 64 -t 0.5.eth2  |    10.6 Mpps
+   3     | pfq-load -q3   | pfq-counters -c 64 -t 0.5.eth2  |    14.8 Mpps
+   4     | pfq-load -q4   | pfq-counters -c 64 -t 0.5.eth2  |    14.8 Mpps
 
