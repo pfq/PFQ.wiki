@@ -72,3 +72,23 @@ Config
    3     | pfq-load -q3   |    14.8 Mpps           |  14.6 Mpps
    4     | pfq-load -q4   |    14.8 Mpps           |  14.4 Mpps
    
+## Test Multi-thread
+
+* traffic generated: 60 bytes long UDP packets (+ethernet CRC), at 14.8Mpps
+* capture tool: user/tool/pfq-counters
+
+### Command Line
+
+The traffic is balanced across 3 user-space thread by with PFQ/lang function `steer_flow`
+
+* Xeon processor: `pfq-counters -f steer_flow -c 64 -t 0.5.eth2 -t 0.4 -t 0.3`
+* i7 processor: `pfq-counters -f steer_flow -c 64 -t 0.3.eth2 -t 0.2 -t 0.1`
+
+
+  RSS    |     setup      |   Capture speed (Xeon) | Capture Speed (i7)
+---------|----------------|------------------------|------------
+   1     | pfq-load -q1   |                        |  5.44  Mpps  
+   2     | pfq-load -q2   |                        |  10.33 Mpps
+   3     | pfq-load -q3   |                        |  14.6 Mpps
+   4     | pfq-load -q4   |                        |  14.5 Mpps
+   
