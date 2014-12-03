@@ -39,6 +39,6 @@ Tools
 
 Performance
 
-* [Xeon] (https://github.com/pfq/PFQ/wiki/Intel-Xeon-Processor)
+* [Intel] (https://github.com/pfq/PFQ/wiki/Intel-Processors)
 
 [Release Note](https://github.com/pfq/PFQ/wiki/Release-Notes)
