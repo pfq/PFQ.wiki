@@ -57,7 +57,7 @@ Config
 ## Test Single Thread
 
 * traffic generated: 60 bytes long UDP packets (+ethernet CRC), at 14.8Mpps
-* capture tool: user/tool/pfq-counter
+* capture tool: user/tool/pfq-counters
 
 ### Command Line
 
