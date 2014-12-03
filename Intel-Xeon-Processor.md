@@ -52,7 +52,7 @@ Config
 * traffic generated: 69byte long UDP (+ethernet CRC) packets, at 14.8Mpps
 * capture tool: user/tool/pfq-counter
 
- RSS     |   setup        |  command line                   |   capture (Mpps) 
+  RSS    |     setup      |         command line            |   capture (Mpps) 
 ---------|----------------|---------------------------------|-----------------
    1     | pfq-load -q1   | pfq-counters -c 64 -t 0.5.eth2  |     5.72 Mpps
    2     | pfq-load -q2   | pfq-counters -c 64 -t 0.5.eth2  |    10.6 Mpps
