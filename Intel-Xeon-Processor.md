@@ -11,6 +11,8 @@ Xeon X5650, 6 cores @ 2.66Ghz, 16GB RM, NIC Intel 10G 82599.
 The kernel module has been configured with the following pfq.conf file:
 
 ```
+# PFQ config
+
 Config
 {
     pfq_module   = "/opt/PFQ/kernel/pfq.ko",
@@ -56,8 +58,8 @@ Config
 
 ## Results
 
-+---------------------+--------------------+-----------------+
-|   configuration     |     test           |     performance |
-+---------------------+--------------------+-----------------+
+
+   configuration    |     test        |     performance 
+--------------------|-----------------|-----------------
 
 
