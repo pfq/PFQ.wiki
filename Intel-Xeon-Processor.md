@@ -66,4 +66,3 @@ Config
    3     | pfq-laod -q3   | pfq -c 64 -t 0.5.eth2  |    14.8 Mpps
    4     | pfq-laod -q4   | pfq -c 64 -t 0.5.eth2  |    14.8 Mpps
 
-
