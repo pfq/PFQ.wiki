@@ -49,7 +49,7 @@ Config
 
 ## Test Single Thread
 
-* traffic generated: 69byte long UDP (+ethernet CRC) packets, at 14.8Mpps
+* traffic generated: 60 bytes long UDP packets (+ethernet CRC), at 14.8Mpps
 * capture tool: user/tool/pfq-counter
 
   RSS    |     setup      |         command line            |   capture (Mpps) 
