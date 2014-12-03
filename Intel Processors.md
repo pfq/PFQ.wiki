@@ -79,7 +79,7 @@ Config
 
 ### Command Line
 
-The traffic is balanced across 3 user-space threads with PFQ/lang function `steer_flow`. Note: only simple PFQ/lang computations can be specified with the -f option.
+The traffic is balanced across 3 user-space threads with the PFQ/lang function `steer_flow`. Additional steering functions are described in PFQ/lang wiki.
 
 * Xeon processor: `pfq-counters -f steer_flow -c 64 -t 0.5.eth2 -t 0.4 -t 0.3`
 * i7 processor: `pfq-counters -f steer_flow -c 64 -t 0.3.eth2 -t 0.2 -t 0.1`
