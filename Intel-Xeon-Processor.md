@@ -8,10 +8,11 @@ Xeon X5650, 6 cores @2.66Ghz, 16GB RM, NIC Intel 10G 82599.
 
 ## Software configuration
 
-_To enable DCA properly load ioatdma kernel module first_. FQ kernel module has been configured with the following pfq.conf file:
+To properly enable DCA, load _ioatdma_ kernel module first. 
+The PFQ kernel module has been configured and loaded with the following config file:
 
 ```
-# PFQ config
+# ~/.pfq.conf 
 
 Config
 {
