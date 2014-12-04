@@ -15,7 +15,7 @@ In this page we report the performance of PFQ running on top of two different In
 
 * The device driver used is the Intel ixgbe-3.22.2, compiled through [pfq-omatic] (https://github.com/pfq/PFQ/wiki/PFqOmatic) script.
 
-* The PFQ kernel module has been configured and loaded with [pfq-load](https://github.com/pfq/PFQ/wiki/PFqLoad), using the following config file:
+* The PFQ kernel module is configured and loaded with [pfq-load](https://github.com/pfq/PFQ/wiki/PFqLoad), using the following config file:
 
 ```
 # ~/.pfq.conf 
