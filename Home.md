@@ -39,6 +39,6 @@ Tools
 
 Performance
 
-* [Intel] (https://github.com/pfq/PFQ/wiki/Intel-Processors)
+* [Intel Processors] (https://github.com/pfq/PFQ/wiki/Intel-Processors)
 
 [Release Note](https://github.com/pfq/PFQ/wiki/Release-Notes)
