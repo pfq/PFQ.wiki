@@ -69,8 +69,8 @@ Config
 ---------|----------------|------------------------|------------
    1     | pfq-load -q1   |     5.72 Mpps          |  6.4  Mpps 
    2     | pfq-load -q2   |    10.6 Mpps           |  12.1 Mpps
-   3     | pfq-load -q3   |    14.8 Mpps           |  14.6 Mpps
-   4     | pfq-load -q4   |    14.8 Mpps           |  14.4 Mpps
+   3     | pfq-load -q3   |   ~14.8 Mpps           |  14.6 Mpps
+   4     | pfq-load -q4   |   ~14.8 Mpps           |  14.4 Mpps
    
 
 ## Test Multi-thread
