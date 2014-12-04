@@ -56,7 +56,7 @@ Config
 
 ## Test Single Thread
 
-* traffic generated: 60 bytes long UDP packets (+ethernet CRC), at 14.8Mpps
+* traffic generated: 60 bytes long UDP packets with random IP addresses, at 14.8Mpps
 * capture tool: user/tool/pfq-counters
 
 ### Command Line
@@ -73,11 +73,11 @@ Config
    4     | pfq-load -q4   |   ~14.8 Mpps           |  14.4 Mpps
    
 
-## Test Multi-thread
+## Test Multiple Threads
 
 The traffic is balanced across 2 (or more) user-space threads with the PFQ/lang function `steer_flow`. Additional steering functions are described in [PFQ/lang wiki] (http://pfq.github.io/PFQ/lang/haskell/Network-PFq-Default.html).
 
-* traffic generated: 60 bytes long UDP packets (+ethernet CRC), at 14.8Mpps
+* traffic generated: 60 bytes long UDP packets with random IP addresses, at 14.8Mpps
 * capture tool: user/tool/pfq-counters
 
 ### Command Line
