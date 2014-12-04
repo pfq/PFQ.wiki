@@ -1,6 +1,6 @@
 # Description 
 
-In this page we report the performance of PFQ running on top of two well known Intel processor architectures, Xeon and i7.
+In this page we report the performance of PFQ running on top of two different Intel processor architectures, Xeon and i7.
 
 ## Processors features
 
@@ -13,9 +13,9 @@ In this page we report the performance of PFQ running on top of two well known I
 
 * To properly enable DCA, load _ioatdma_ kernel module first. 
 
-* The device driver used is the Intel ixgbe-3.22.2, compiled through [pfq-omatic](https://github.com/pfq/PFQ/wiki/PFqOmatic).
+* The device driver used is the Intel ixgbe-3.22.2, compiled through [pfq-omatic] script (https://github.com/pfq/PFQ/wiki/PFqOmatic).
 
-* The PFQ kernel module has been configured and loaded with the following config file:
+* The PFQ kernel module has been configured and loaded with pfq-load with the following config file:
 
 ```
 # ~/.pfq.conf 
