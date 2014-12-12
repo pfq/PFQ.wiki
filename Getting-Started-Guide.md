@@ -57,15 +57,21 @@ Before installing the framework, ensure the following Haskell libraries are inst
 
 You can use the cabal tool to install them. More information on cabal are available at: [https://www.haskell.org/cabal/download.html](https://www.haskell.org/cabal/download.html).
 
-In addition, we suggest to update cabal to the most recent version with:
+We suggest to update cabal to the most recent version with:
 
 `cabal install cabal-install`
 
 Please ensure you have ~/cabal/bin in your PATH.
 
+The following command installs the required libraries:
+
+```
+cabal install filepath directory unix process daemons network cmdargs hslogger ansi-terminal storable-tuple storablevector data-default semigroups mtl regex-posix bytestring split
+```
+
 ## Build the software
 
-2. From the base directory launch the following command:
+From the base directory launch the following command:
 
 `runhaskell Build.hs install`
 
@@ -92,6 +98,6 @@ The following components are currently part of the framework:
 * pfq-omatic
 * pfq-load
 * pfqd
-* C/C++-test
-* C/C++-tools
+* test
+* tool
  
