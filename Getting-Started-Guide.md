@@ -22,7 +22,8 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 * Kernel headers, required to compile modules for your kernel.
 * A gcc compiler, the one used to compile the kernel in use.
 * A g++ compiler (g++-4.7, clang-3.3, or higher), required to compile user-space tools and applications.
-* Haskell-platform: to compile user-space tools.
+* GHC Glasgow Haskell Compiler 7.8 or higher.
+* Alex and happy tool.
 * CMake and make.
 
 ## Obtaining Source Codes
@@ -57,27 +58,19 @@ Before installing the framework, ensure the following Haskell libraries are inst
 
 You can use the cabal tool to install them. More information on cabal are available at: [https://www.haskell.org/cabal/download.html](https://www.haskell.org/cabal/download.html).
 
-We suggest to update cabal to the most recent version with:
-
-`cabal install cabal-install`
-
-Please ensure you have ~/cabal/bin in your PATH.
-
-The following command installs the required libraries:
-
-```
-cabal install filepath directory unix process daemons network cmdargs hslogger ansi-terminal storable-tuple storablevector data-default semigroups mtl regex-posix bytestring split
-```
-
 ## Build the software
 
-From the base directory launch the following command:
+1. To install libraries dependencies, from the base directory launch the following command:
+
+`cabal install --only-dep`
+
+2. To build and install the framework:
 
 `runhaskell Build.hs install`
 
-The command will configure, build and install the PFQ framework satisfying the dependencies and the correct order of build of the various components. 
+The command configures, compiles and installs the framework satisfying the dependencies and the correct order of build.
 
-Alternatively, you can specify the list of components you want to build from the command line. The following command shows the list of targets available:
+3. Alternatively, you can specify the list of components you want to build from the command line. The following command shows the targets available:
 
 `runhaskell Build.hs show`
 
