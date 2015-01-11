@@ -1,18 +1,19 @@
 ## pfq-load script
 
-`pfq-load` is a Haskell script that can be used load PFQ kernel module and related _pfq-omatized_ device drivers.
+`pfq-load` is a Haskell script designed to load PFQ kernel module and related _pfq-omatized_ device drivers.X
 This script allows:
 
 * to choose the algorithm used to distribute IRQ (available algorithms are: naive, round-robin, even, odd, all-in:_core_, comb:_core_).
 * to specify the first core used by IRQ affinity.
 * to exclude cores from IRQ affinity.
 * to specify the number of hardware queues in use. 
+* to set ethtool parameters for each device.
 
 ## Command line options
 
 ```
 # pfq-load --help
-pfq-load 3.7
+pfq-load 4.0
 
 pfq-load [OPTIONS] [ITEM]
 
@@ -30,7 +31,7 @@ Common flags:
 
 ## Config file
 
-`pfq-load` takes a configuration file, usually stored in ~/pfq.conf.
+`pfq-load` reads a configuration file, usually stored in ~/pfq.conf.
 Such a file specifies the paths where binaries are stored, as well as, the options required to load the kernel modules and setup the optimal configuration.
 
 The following example shows a typical configuration for the **Intel** **ixgbe** device driver.
@@ -44,11 +45,11 @@ Config
 {
     pfq_module   = "/opt/PFQ/kernel/pfq.ko",
 
-    pfq_options  = [ "direct_capture=1", "capture_incoming=0", "prefetch_len=8", "recycle_len=16000" ],
+    pfq_options  = [ "direct_capture=1", "capture_incoming=0", "batch_len=32", "skb_pool_size=1024" ],
 
     exclude_core = [],
 
-    irq_affinity = "round-robin",
+    irq_affinity = ["naive"],
 
     drivers =
     [
@@ -63,23 +64,30 @@ Config
                {
                    devname  = "eth2",
                    devspeed = Just 10000,
-                   flowctrl = No
+                   flowctrl = No,
+                   ethopt   = [("-G", "tx", 768),
+                               ("-C", "tx-frames-irq", 1024),
+                               ("-C", "rx-usecs", 50)]
                },
                Device
                {
                    devname  = "eth3",
                    devspeed = Just 10000,
-                   flowctrl = No
+                   flowctrl = No,
+                   ethopt   = [("-G", "tx", 768),
+                               ("-C", "tx-frames-irq", 1024),
+                               ("-C", "rx-usecs", 50)]
                }
             ]
         }
     ]
 }
+
 ```
 
 ## Example
 
-Configure the system to use 3 hardware queues:
+Load PFQ and configure the system to use 3 hardware queues:
 
 ```
 root :: ~ -> pfq-load -q 3
