@@ -28,7 +28,7 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 
 ## Obtaining Source Codes
 
-You can clone the source codes from the github repository with The following line:
+You can clone the source codes from the GitHub repository with The following line:
  
 `git clone https://github.com/pfq/PFQ.git`
 
@@ -68,7 +68,7 @@ You can use the cabal tool to install them. More information on cabal are availa
 
 `runhaskell Build.hs install`
 
-The command configures, compiles and installs the framework satisfying the dependencies and the correct order of build.
+The command configures, compiles and installs the framework satisfying the dependencies and the correct order of building of various components.
 
 3. Alternatively, you can specify the list of components you want to build from the command line. The following command shows the targets available:
 
