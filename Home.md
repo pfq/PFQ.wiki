@@ -21,7 +21,7 @@ User space libraries
     * [C++11 Library](http://pfq.github.io/PFQ/v4.x/api/cpp/html/index.html)
     * [Haskell Library](http://pfq.github.io/PFQ/v4.x/api/haskell/index.html)
 
-Q-Lang v4.x
+PFQ/lang v4.x
 
 * [eDSL for C++11](http://pfq.github.io/PFQ/v4.x/lang/cpp/html/index.html)
 * [eDLS for Haskell](http://pfq.github.io/PFQ/v4.x/lang/haskell/index.html)
