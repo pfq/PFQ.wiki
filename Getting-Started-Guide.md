@@ -58,6 +58,10 @@ apt-get install ghc/experimental
 
 ### Ubuntu 14.04.1 LTS (Trusty Tahr)
 
+### Other Linux distributions
+
+To make your system ready for Haskell LTS 1.0, follow the instructions at [http://www.stackage.org/install](stackage).
+
 ## Obtaining Source Codes
 
 You can clone the source codes from the GitHub repository with The following line:
