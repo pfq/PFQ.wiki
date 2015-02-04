@@ -58,6 +58,20 @@ apt-get install ghc/experimental
 
 ### Ubuntu 14.04.1 LTS (Trusty Tahr)
 
+```
+sudo apt-get update
+sudo apt-get install -y software-properties-common
+sudo add-apt-repository -y ppa:hvr/ghc
+sudo apt-get update
+sudo apt-get install -y cabal-install-1.20 ghc-7.8.4
+cat >> ~/.bashrc <<EOF
+export PATH=~/.cabal/bin:/opt/cabal/1.20/bin:/opt/ghc/7.8.4/bin:$PATH
+EOF
+export PATH=~/.cabal/bin:/opt/cabal/1.20/bin:/opt/ghc/7.8.4/bin:$PATH
+cabal update
+cabal install alex happy
+```
+
 ### Other Linux distributions
 
 To make your system ready for Haskell LTS 1.0, follow the instructions at [Stackage](http://www.stackage.org/install) site.
