@@ -34,23 +34,27 @@ PFQ is developed and tested on Linux Debian Jessie.
 
 To install GHC 7.8 on Debian Jessie the APT pinning is required. Pinning allows to install packages
 from one version (stable, testing, unstable) without the necessity of upgrading the entire system. 
+More information is available here: [pinning](https://wiki.debian.org/AptPreferences)
 
-GHC 7.8 is currently avaiable from the `experimental` distribution. 
+GHC 7.8 is currently available from the `experimental` distribution. 
 
-1. Add the following line to your apt sources (/etc/apt/sources.list):
+1. Add the following line to apt source file (/etc/apt/sources.list)
 
 ```
 deb http://ftp.debian.org/debian/ experimental main non-free contrib
 ```
 
-2. Update the list of packages with `apt-get update` 
+2. Update the list of packages
 
-3. Install GHC package with:
+```
+apt-get update
+``` 
+
+3. Install GHC 7.8
 
 ```
 apt-get install ghc/experimental 
 ```
-
 
 ### Ubuntu 14.04.1 LTS (Trusty Tahr)
 
