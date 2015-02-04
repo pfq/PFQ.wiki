@@ -2,10 +2,11 @@ This guide covers the following topics:
 
 1. What is PFQ.
 2. HW and SW Requirements.
-3. Obtaining source codes.
-4. Satisfy library dependencies.
-5. Build the software.
-6. Software components. 
+3. Linux Distributions.
+4. Obtaining source codes.
+5. Satisfy library dependencies.
+6. Build the software.
+7. Software components. 
 
 ***
 
