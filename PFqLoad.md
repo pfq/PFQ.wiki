@@ -1,24 +1,23 @@
 ## pfq-load script
 
-`pfq-load` is a Haskell script designed to load PFQ kernel module and related _pfq-omatized_ device drivers.X
-This script allows:
+`pfq-load` is a Haskell script designed to load PFQ kernel module and related _pfq-omatized_ device drivers. The script allows:
 
 * to choose the algorithm used to distribute IRQ (available algorithms are: naive, round-robin, even, odd, all-in:_core_, comb:_core_).
 * to specify the first core used by IRQ affinity.
-* to exclude cores from IRQ affinity.
+* to exclude some cores from IRQ affinity.
 * to specify the number of hardware queues in use. 
 * to set ethtool parameters for each device.
 
 ## Command line options
 
 ```
-# pfq-load --help
-pfq-load 4.0
+pfq-load 4.1
 
 pfq-load [OPTIONS] [ITEM]
 
 Common flags:
-  -c --config=FILE      Specify configuration file (default ~/.pfq.conf)
+  -c --config=FILE      Specify config file (default ~/.pfq.conf)
+  -k --kmodule=ITEM     Override the kmodule specified in config file
   -a --algorithm=ITEM   Irq affinity algorithm: naive, round-robin, even,
                         odd, all-in:id, comb:id
   -f --first-core=NUM   First core used for irq affinity
