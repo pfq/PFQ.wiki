@@ -2,13 +2,13 @@
 
 _Pfq-omatic_ is a Haskell script that can be used to compile the source codes of network device drivers and obtain versions specialized for PFQ. By overloading various symbols at compile time, _pfq-omatic_ enables drivers to:
 
-* achieve high performance (e.g. linespeed of Intel 10Gbit adapters).
+* achieve high performance (e.g. line-speed of Intel 10G adapters).
 * exploit the PFQ socket buffer allocator. 
-* send packets directly to PFQ.
+* send to and capture packets directly from PFQ.
 
-Using PFQ on top of pfq-omatic drivers, interpose the kernel module between the device driver and the network stack of the Linux kernel. In this vein, functional computations can process packets, dispatch them sockets, forward them to network devices or to the Linux kernel, on per-packet-basis.
+Additionally, the use of PFQ on top of pfq-omatic drivers interposes the kernel module between the device driver and the network stack of the Linux kernel. In this vein, the functional computations created with the PFQ/lang can process packets, dispatch them sockets, forward them to network devices or to the Linux kernel, on per-packet-basis.
 
-Therefore, functional computations can be used to implement a simple firewall, a switched node, early stages computations for network applications, or a combination of the preceding.
+With _pfq-omatic_ drivers, functional computations can be used to implement a simple firewall, a switched node, a load balancer, or early stages computations for networking applications.
 
 ## pfq-omatic session
 
