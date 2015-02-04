@@ -76,7 +76,7 @@ cabal install alex happy
 
 ### Other Linux distributions
 
-To make your system ready for Haskell LTS 1.0, follow the instructions at [Stackage](http://www.stackage.org/install) site.
+Follow the instructions at [Stackage](http://www.stackage.org/install) site.
 
 ## Obtaining Source Codes
 
