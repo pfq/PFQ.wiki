@@ -58,6 +58,8 @@ apt-get install ghc/experimental
 
 ### Ubuntu 14.04.1 LTS (Trusty Tahr)
 
+Use Hebert's PPA to install GHC and cabal-install (as described at [Stackage](http://www.stackage.org/install)):
+
 ```
 sudo apt-get update
 sudo apt-get install -y software-properties-common
