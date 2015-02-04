@@ -82,14 +82,14 @@ Example:
 The following components are currently part of the framework:
 
 * pfq.ko
-* pfq-clib
+* pfq-clic
 * pfq-cpplib
 * pfq-haskell-lib
+* pfq-counters-hs
 * irq-affinity
-* pfq-counters
 * pfq-omatic
 * pfq-load
+* pfq-stress
 * pfqd
 * test
 * tool
- 
