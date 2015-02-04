@@ -57,21 +57,19 @@ Before installing the framework, ensure the following Haskell libraries are inst
 * bytestring
 * split
 
-You can use the cabal tool to install them. More information on cabal are available at: [https://www.haskell.org/cabal/download.html](https://www.haskell.org/cabal/download.html).
-
-## Build the software
-
-1. To install libraries dependencies, from the base directory launch the following command:
+You can use the cabal tool to install them. From the base directory launch the following command:
 
 `cabal install --only-dep`
 
-2. To build and install the framework:
+## Build the software
+
+* To build and install the framework:
 
 `runhaskell Build.hs install`
 
 The command configures, compiles and installs the framework satisfying the dependencies and the correct order of building of various components.
 
-3. Alternatively, you can specify the list of components you want to build from the command line. The following command shows the targets available:
+* Alternatively, you can specify the list of components you want to build from the command line. The following command shows the targets available:
 
 `runhaskell Build.hs show`
 
