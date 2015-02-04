@@ -21,7 +21,7 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 * Linux kernel 3.0 or higher.
 * Kernel headers, required to compile modules for your kernel.
 * A gcc compiler, the one used to compile the kernel in use.
-* A g++ compiler (g++-4.7, clang-3.3, or higher), required to compile user-space tools and applications.
+* A g++ compiler (g++-4.8/clang-3.4 or higher), required to compile user-space tools and applications.
 * GHC Glasgow Haskell Compiler 7.8 or higher.
 * Alex and happy tool.
 * CMake and make.
