@@ -45,10 +45,10 @@ deb http://ftp.debian.org/debian/ experimental main non-free contrib
 
 2. Update the list of packages with `apt-get update` 
 
-3. Install packages with:
+3. Install GHC package with:
 
 ```
-apt-get install ghc/experimental cabal-install/experimental happy/experimental alex/experimental 
+apt-get install ghc/experimental 
 ```
 
 
