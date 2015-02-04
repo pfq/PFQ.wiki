@@ -41,6 +41,7 @@ Before installing the framework, ensure the following Haskell libraries are inst
 * filepath
 * directory
 * unix
+* clock
 * process
 * daemons
 * network
