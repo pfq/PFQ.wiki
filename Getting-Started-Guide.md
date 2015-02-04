@@ -81,7 +81,7 @@ Follow the instructions at [Stackage](http://www.stackage.org/install) site.
 
 ## Obtaining Source Codes
 
-You can clone the source codes from the GitHub repository with The following line:
+Clone the source codes from the GitHub repository with The following line:
  
 `git clone https://github.com/pfq/PFQ.git`
 
@@ -110,7 +110,7 @@ Before installing the framework, ensure the following Haskell libraries are inst
 * bytestring
 * split
 
-You can use the cabal tool to install them. From the base directory launch the following command:
+You can use the cabal tool to install them. From the base directory launch the command:
 
 `cabal install --only-dep`
 
@@ -120,7 +120,7 @@ You can use the cabal tool to install them. From the base directory launch the f
 
 `runhaskell Build.hs install`
 
-The command configures, compiles and installs the framework satisfying the dependencies and the correct order of building of various components.
+The command configures, compiles and installs the framework satisfying the dependencies and the correct order to build of various components.
 
 * Alternatively, you can specify the list of components you want to build from the command line. The following command shows the targets available:
 
