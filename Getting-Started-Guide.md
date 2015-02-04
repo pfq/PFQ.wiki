@@ -28,6 +28,7 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 * CMake and make.
 
 ## Linux distributions
+
 PFQ is developed and tested on Linux Debian Jessie. 
 
 ### Debian Jessie
@@ -38,19 +39,19 @@ More information is available on [Debian](https://wiki.debian.org/AptPreferences
 
 GHC 7.8 is currently available from the `experimental` distribution. 
 
-1. Add the following line to apt source file (/etc/apt/sources.list)
+* Add the following line to apt source file (/etc/apt/sources.list)
 
 ```
 deb http://ftp.debian.org/debian/ experimental main non-free contrib
 ```
 
-2. Update the list of packages
+* Update the list of packages
 
 ```
 apt-get update
 ``` 
 
-3. Install GHC 7.8
+* Install GHC 7.8
 
 ```
 apt-get install ghc/experimental 
