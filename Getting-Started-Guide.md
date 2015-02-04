@@ -34,7 +34,7 @@ PFQ is developed and tested on Linux Debian Jessie.
 
 To install GHC 7.8 on Debian Jessie the APT pinning is required. Pinning allows to install packages
 from one version (stable, testing, unstable) without the necessity of upgrading the entire system. 
-More information is available here: [pinning](https://wiki.debian.org/AptPreferences)
+More information is available on [Debian](https://wiki.debian.org/AptPreferences) site.
 
 GHC 7.8 is currently available from the `experimental` distribution. 
 
@@ -60,7 +60,7 @@ apt-get install ghc/experimental
 
 ### Other Linux distributions
 
-To make your system ready for Haskell LTS 1.0, follow the instructions at [http://www.stackage.org/install](stackage).
+To make your system ready for Haskell LTS 1.0, follow the instructions at [Stackage](http://www.stackage.org/install) site.
 
 ## Obtaining Source Codes
 
