@@ -43,3 +43,28 @@
 ## PFQ 3.7
 
  * pfq-load utility added.
+
+## PFQ 3.8
+
+ * Aggressive polling added to libraries.
+ * Performance improvements.
+ * pfq-load utility improved.
+ * Bug fixes.
+
+## PFQ 4.0
+
+ * Transparent support of kernel transmission threads.
+ * Linux Kernel 3.18 xmit_more bit ready.
+ * New APIs for transmission of packets.
+ * Shared memory on top of HugePages.
+ * Switched to LTS 1.0 Haskell (Stackage).
+ * Accelerated pcap library.
+ * Bug fixes.
+
+## PFQ 4.1
+
+ * New SPSC double-buffered variadic Tx queue.
+ * Active timestamping for transmission.
+ * Improved performance and stability.
+ * Various bug fixes.
+
