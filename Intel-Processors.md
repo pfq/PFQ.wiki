@@ -57,13 +57,11 @@ Config
 ## Test Single Thread
 
 * traffic generated: 60 bytes long UDP packets with random IP addresses, at 14.8Mpps
-* capture tool: user/tool/pfq-counters
 
-### Command Line
+### Command Line (Rx)
 
 * Xeon processor: `pfq-counters -c 64 -t 0.5.eth2`
 * i7 processor: `pfq-counters -c 64 -t 0.3.eth2`
-
 
   RSS    |     setup      |   Capture speed (Xeon) | Capture Speed (i7)
 ---------|----------------|------------------------|------------
@@ -71,7 +69,19 @@ Config
    2     | pfq-load -q2   |    10.6 Mpps           |  12.1 Mpps
    3     | pfq-load -q3   |   ~14.8 Mpps           |  14.6 Mpps
    4     | pfq-load -q4   |   ~14.8 Mpps           |  14.4 Mpps
-   
+
+### Command Line (Tx)
+
+* Xeon processor: `pfq-gen -l 60 -R -t 0.5.eth2 -k 1,2...`
+* i7 processor: `pfq-gen -l 60 -R -t 0.3.eth2 -l 1,2...`
+    
+  TSS    |     setup      |   Tx (Xeon)    | TX Speed (i7)
+---------|----------------|----------------|------------
+   1     |     -k 1       |     7.5 Mpps   |   
+   2     |     -k 1,2     |    14.6 Mpps   | 
+   3     |    -k 1,2,3    |    14.8 Mpps   |    
+   4     |  -k 1,2,3,4    |    14.8 Mpps   |      - 
+
 
 ## Test Multiple Threads
 
@@ -92,4 +102,4 @@ The traffic is balanced across 2 (or more) user-space threads with the PFQ/lang 
    2     | pfq-load -q2   |       9.7 Mpps         |  10.33 Mpps
    3     | pfq-load -q3   |       14.1 Mpps        |  14.6 Mpps
    4     | pfq-load -q4   |       14.6 Mpps        |  14.5 Mpps
-   
+
