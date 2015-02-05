@@ -78,7 +78,7 @@ Config
   TSS    |     setup      |   Tx (Xeon)    | TX Speed (i7)
 ---------|----------------|----------------|------------
    1     |     -k 1       |     7.5 Mpps   |   9.5 Mpps
-   2     |     -k 1,2     |    14.6 Mpps   |  13.8 Mpps
+   2     |     -k 1,2     |    14.3 Mpps   |  13.8 Mpps
    3     |    -k 1,2,3    |    14.8 Mpps   |  13.0 Mpps
    4     |  -k 1,2,3,4    |    14.8 Mpps   |      - 
 
