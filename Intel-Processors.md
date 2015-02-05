@@ -73,13 +73,13 @@ Config
 ### Command Line (Tx)
 
 * Xeon processor: `pfq-gen -l 60 -R -t 0.5.eth2 -k 1,2...`
-* i7 processor: `pfq-gen -l 60 -R -t 0.3.eth2 -l 1,2...`
+* i7 processor: `pfq-gen -l 60 -R -t 0.3.eth2 -k 1,2...`
     
   TSS    |     setup      |   Tx (Xeon)    | TX Speed (i7)
 ---------|----------------|----------------|------------
-   1     |     -k 1       |     7.5 Mpps   |   
-   2     |     -k 1,2     |    14.6 Mpps   | 
-   3     |    -k 1,2,3    |    14.8 Mpps   |    
+   1     |     -k 1       |     7.5 Mpps   |   9.5 Mpps
+   2     |     -k 1,2     |    14.6 Mpps   |  13.8 Mpps
+   3     |    -k 1,2,3    |    14.8 Mpps   |  13.0 Mpps
    4     |  -k 1,2,3,4    |    14.8 Mpps   |      - 
 
 
