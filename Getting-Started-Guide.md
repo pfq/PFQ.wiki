@@ -118,7 +118,7 @@ You can use the cabal tool to install them. From the base directory launch the c
 
 * To build and install the framework:
 
-`runhaskell Build.hs install`
+`runhaskell Build.hs install --release`
 
 The command configures, compiles and installs the framework satisfying the dependencies and the correct order to build of various components.
 
@@ -128,7 +128,7 @@ The command configures, compiles and installs the framework satisfying the depen
 
 Example:
 
-`runhaskell Build.hs install pfq.ko pfqd`
+`runhaskell Build.hs install pfq.ko pfqd --release`
 
 ## Software Components
 
