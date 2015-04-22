@@ -135,7 +135,7 @@ Example:
 The following components are currently part of the framework:
 
 * pfq.ko
-* pfq-clic
+* pfq-clib
 * pfq-cpplib
 * pfq-haskell-lib
 * pfq-counters-hs
