@@ -31,7 +31,7 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 
 PFQ is developed and tested on Linux Debian Jessie. 
 
-### Debian Jessie
+### Debian Jessie (Testing)
 
 To install GHC 7.8 on Debian Jessie the APT pinning is required. Pinning allows to install packages
 from one version (stable, testing, unstable) without the necessity of upgrading the entire system. 
@@ -54,8 +54,16 @@ apt-get update
 * Install GHC 7.8
 
 ```
-apt-get install ghc/experimental 
+apt-get install -t experimental ghc 
 ```
+
+### Recent Debian Jessie (stable)
+
+Debian Jessie is currently the stable distribution. Accidentally GHC 7.8 is not yet available for it and no more available from the `experimental` (note: it is present in `sid` even if I personally experienced major problems pinning from this latter). 
+
+Hence I suggest to either manually compile GHC from the source code or switch to GHC 7.10, which, in turn, comes from the experimental release.
+
+In order to use GHC 7.10 to compile PFQ, ensure to use the Stackage configuration available from the [nightly build](https://www.stackage.org/nightly/cabal.config).  
 
 ### Ubuntu 14.04.1 LTS (Trusty Tahr)
 
