@@ -59,11 +59,11 @@ apt-get install -t experimental ghc
 
 ### Recent Debian Jessie (stable)
 
-Debian Jessie is currently the stable distribution. Accidentally GHC 7.8 is not yet available for it and no more available from the `experimental` (note: it is present in `sid` even if I personally experienced major problems pinning from this latter). 
+Debian Jessie is currently the stable distribution. Accidentally GHC 7.8 is not yet available for it and is no more available from the `experimental` (note: it is present in `sid` even if I personally experienced major problems pinning from this latter). 
 
-Hence I suggest to either manually compile GHC from the source code or switch to GHC 7.10, which, in turn, comes from the experimental release.
+Hence it is recommended to either manually compile GHC from the source code or to switch to GHC 7.10, which, in turn, comes from the experimental release.
 
-In order to use GHC 7.10 to compile PFQ, ensure to use the Stackage configuration available from the [nightly build](https://www.stackage.org/nightly/cabal.config).  
+In order to use GHC 7.10 to compile PFQ, ensure to be using the Stackage configuration available from the [nightly build](https://www.stackage.org/nightly/cabal.config).  
 
 ### Ubuntu 14.04.1 LTS (Trusty Tahr)
 
