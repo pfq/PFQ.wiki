@@ -75,7 +75,7 @@ Config
 
 * Xeon processor: `pfq-counters -c 64 -t 0.7.eth2:eth4`
 
-Note: this test is performed aggregating traffic from two different boards.
+Note: this test is performed capturing traffic from two different boards.
 
   RSS    |     setup      |  Xeon-E51660     
 ---------|----------------|----------------
@@ -84,7 +84,7 @@ Note: this test is performed aggregating traffic from two different boards.
    3     | pfq-load -q3   |   ~28.0 Mpps   
    4     | pfq-load -q4   |   ~27.4 Mpps   
 
-### Command Line (Tx)
+### Traffic generation
 
 * Xeon processor: `pfq-gen -l 60 -R -t 0.5.eth2 -k 1,2...`
 * i7 processor: `pfq-gen -l 60 -R -t 0.3.eth2 -k 1,2...`
