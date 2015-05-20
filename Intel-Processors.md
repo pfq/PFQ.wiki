@@ -59,7 +59,7 @@ Config
 
 * traffic generated: 60 bytes long UDP packets with random IP addresses, at 14.8Mpps
 
-### Command Line: capture (Rx) 10G
+### Capture 10G (Rx)
 
 * Xeon processor: `pfq-counters -c 64 -t 0.5.eth2`
 * i7 processor: `pfq-counters -c 64 -t 0.3.eth2`
@@ -71,9 +71,11 @@ Config
    3     | pfq-load -q3   |   ~14.8 Mpps   | ~14.8 Mpps   | 14.6 Mpps
    4     | pfq-load -q4   |   ~14.8 Mpps   | ~14.8 Mpps   | 14.4 Mpps
 
-### Command Line: capture (Rx) 20G
+### Capture 20G (Rx)
 
-* Xeon processor: `pfq-counters -c 64 -t 0.7.eth2:eth3`
+* Xeon processor: `pfq-counters -c 64 -t 0.7.eth2:eth4`
+
+Note: this test is performed aggregating traffic from two different boards.
 
   RSS    |     setup      |  Xeon-E51660     
 ---------|----------------|----------------
