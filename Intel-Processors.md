@@ -8,6 +8,7 @@ In this page we report the performance of PFQ running on top of two different In
 
 * Intel(R) Core(TM), CPU i7-2600, 4 cores @3.40Ghz, 8GB RM, NIC Intel 10G 82599.
 
+* Intel(R) Xeon(R) CPU E5-1660 v3 @ 3.00GHz
 
 ## Software configuration
 
@@ -58,17 +59,17 @@ Config
 
 * traffic generated: 60 bytes long UDP packets with random IP addresses, at 14.8Mpps
 
-### Command Line (Rx)
+### Command Line: capture (Rx)
 
 * Xeon processor: `pfq-counters -c 64 -t 0.5.eth2`
 * i7 processor: `pfq-counters -c 64 -t 0.3.eth2`
 
-  RSS    |     setup      |   Capture speed (Xeon) | Capture Speed (i7)
----------|----------------|------------------------|------------
-   1     | pfq-load -q1   |     5.72 Mpps          |  6.4  Mpps 
-   2     | pfq-load -q2   |    10.6 Mpps           |  12.1 Mpps
-   3     | pfq-load -q3   |   ~14.8 Mpps           |  14.6 Mpps
-   4     | pfq-load -q4   |   ~14.8 Mpps           |  14.4 Mpps
+  RSS    |     setup      |  Xeon-E51660   | Xeon X5650   | i7-2600     
+---------|----------------|----------------|--------------|-----------
+   1     | pfq-load -q1   |      7.8Mpps   |  5.72 Mpps   |  6.4  Mpps 
+   2     | pfq-load -q2   |   ~14.8 Mpps   |  10.6 Mpps   | 12.1 Mpps
+   3     | pfq-load -q3   |   ~14.8 Mpps   | ~14.8 Mpps   | 14.6 Mpps
+   4     | pfq-load -q4   |   ~14.8 Mpps   | ~14.8 Mpps   | 14.4 Mpps
 
 ### Command Line (Tx)
 
