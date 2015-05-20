@@ -59,7 +59,7 @@ Config
 
 * traffic generated: 60 bytes long UDP packets with random IP addresses, at 14.8Mpps
 
-### Command Line: capture (Rx)
+### Command Line: capture (Rx) 10G
 
 * Xeon processor: `pfq-counters -c 64 -t 0.5.eth2`
 * i7 processor: `pfq-counters -c 64 -t 0.3.eth2`
@@ -70,6 +70,17 @@ Config
    2     | pfq-load -q2   |   ~14.8 Mpps   |  10.6 Mpps   | 12.1 Mpps
    3     | pfq-load -q3   |   ~14.8 Mpps   | ~14.8 Mpps   | 14.6 Mpps
    4     | pfq-load -q4   |   ~14.8 Mpps   | ~14.8 Mpps   | 14.4 Mpps
+
+### Command Line: capture (Rx) 20G
+
+* Xeon processor: `pfq-counters -c 64 -t 0.7.eth2:eth3`
+
+  RSS    |     setup      |  Xeon-E51660     
+---------|----------------|----------------
+   1     | pfq-load -q1   |    14.77 Mpps    
+   2     | pfq-load -q2   |   ~27.5 Mpps   
+   3     | pfq-load -q3   |   ~28.0 Mpps   
+   4     | pfq-load -q4   |   ~27.4 Mpps   
 
 ### Command Line (Tx)
 
@@ -103,4 +114,3 @@ The traffic is balanced across 2 (or more) user-space threads with the PFQ/lang 
    2     | pfq-load -q2   |       9.7 Mpps         |  10.33 Mpps
    3     | pfq-load -q3   |       14.1 Mpps        |  14.6 Mpps
    4     | pfq-load -q4   |       14.6 Mpps        |  14.5 Mpps
-
