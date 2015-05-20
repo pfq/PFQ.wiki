@@ -112,7 +112,7 @@ The traffic is balanced across 2 (or more) user-space threads with the PFQ/lang 
 
   RSS    |     setup      |  Xeon-E51660   | Xeon X5650   | i7-2600     
 ---------|----------------|----------------|--------------|------------
-   1     | pfq-load -q1   |                | 5 Mpps       |  5.44  Mpps  
-   2     | pfq-load -q2   |                | 9.7 Mpps     |  10.33 Mpps
-   3     | pfq-load -q3   |                | 14.1 Mpps    |  14.6 Mpps
-   4     | pfq-load -q4   |                | 14.6 Mpps    |  14.5 Mpps
+   1     | pfq-load -q1   |     ~7Mpps     | 5 Mpps       |  5.44  Mpps  
+   2     | pfq-load -q2   |     13.5 Mpps  | 9.7 Mpps     |  10.33 Mpps
+   3     | pfq-load -q3   |    ~14.8 Mpps  | 14.1 Mpps    |  14.6 Mpps
+   4     | pfq-load -q4   |     13.5 Mpps  | 14.6 Mpps    |  14.5 Mpps
