@@ -1,8 +1,8 @@
 # Description 
 
-In this page we report the performance of PFQ running on top of two different Intel processor architectures, Xeon and i7.
+In this page we report the performance of PFQ running on top of different Intel processor architectures, Xeon and i7.
 
-## Processors features
+## Processors
 
 * Intel(R) Xeon(R), CPU X5650, 6 cores @2.66Ghz, 16GB RM, NIC Intel 10G 82599.
 
@@ -59,7 +59,7 @@ Config
 
 * traffic generated: 60 bytes long UDP packets with random IP addresses, at 14.8Mpps
 
-### Capture 10G (Rx)
+### Capture 10G
 
 * Xeon processor: `pfq-counters -c 64 -t 0.5.eth2`
 * i7 processor: `pfq-counters -c 64 -t 0.3.eth2`
@@ -71,7 +71,7 @@ Config
    3     | pfq-load -q3   |   ~14.8 Mpps   | ~14.8 Mpps   | 14.6 Mpps
    4     | pfq-load -q4   |   ~14.8 Mpps   | ~14.8 Mpps   | 14.4 Mpps
 
-### Capture 20G (Rx)
+### Capture 20G
 
 * Xeon processor: `pfq-counters -c 64 -t 0.7.eth2:eth4`
 
