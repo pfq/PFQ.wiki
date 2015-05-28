@@ -59,7 +59,7 @@ apt-get install -t experimental ghc
 
 ### Recent Debian Jessie (stable)
 
-Debian Jessie is currently the stable distribution. Accidentally GHC 7.8 is not yet available from it and is no more available from the `experimental` (note: it is distributed with `sid` even if I personally experienced major problems pinning from this latter). 
+Debian Jessie is currently the stable distribution. Accidentally GHC 7.8 is not yet available from the `stable` repository and is no more available from the `experimental` one (note: it is distributed with `sid` and I personally experienced problems pinning from this latter). 
 
 Hence it is recommended to either manually compile GHC from the source code or to switch to GHC 7.10, which, in turn, comes from the experimental release.
 
