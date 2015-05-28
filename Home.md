@@ -39,6 +39,6 @@ Tools
 
 Performance
 
-* [Intel IXGBE 10-20G] (https://github.com/pfq/PFQ/wiki/IXGBE-10G-20G)
+* [Intel IXGBE 10-20G] (https://github.com/pfq/PFQ/wiki/IXGBE-10-20G)
 
 [Release Note](https://github.com/pfq/PFQ/wiki/Release-Notes)
