@@ -40,6 +40,6 @@ Tools
 Performance
 
 * [Intel IXGBE 10-20G] (https://github.com/pfq/PFQ/wiki/Intel-IXGBE-10-20G)
-* [Intel I40e 40G]
+* [Intel I40e 40G] (https://github.com/pfq/PFQ/wiki/Intel-I40e-40G)
 
 [Release Note](https://github.com/pfq/PFQ/wiki/Release-Notes)
