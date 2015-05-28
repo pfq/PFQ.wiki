@@ -68,3 +68,20 @@
  * Improved performance and stability.
  * Various bug fixes.
 
+## PFQ 4.2
+
+ * Pool of socket buffers improved.
+
+
+## PFQ 4.3
+
+ * Possible regression fixed in group policies.
+ * Internal refactoring of socket groups.
+ * Miscellaneous improvements.
+ * Bug fixes.
+
+
+## PFQ 4.4
+
+ * Improved stability in packet transmission.
+ * Bug fixes.
