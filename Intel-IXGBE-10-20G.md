@@ -14,7 +14,7 @@ In this page we report the performance of PFQ running on top of different Intel 
 
 * To properly enable DCA, load _ioatdma_ kernel module first. 
 
-* The device driver used is the Intel ixgbe-3.22.2, compiled through [pfq-omatic] (https://github.com/pfq/PFQ/wiki/PFqOmatic) script.
+* The device driver used is the Intel ixgbe-3.23.2.1, compiled through [pfq-omatic] (https://github.com/pfq/PFQ/wiki/PFqOmatic) script.
 
 * The PFQ kernel module is configured and loaded with [pfq-load](https://github.com/pfq/PFQ/wiki/PFqLoad), using the following config file:
 
