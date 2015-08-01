@@ -79,10 +79,10 @@ Note: this test is performed capturing traffic from two different boards.
 
   RSS    |     setup      |  Xeon-E51660     
 ---------|----------------|----------------
-   1     | pfq-load -q1   |    14.77 Mpps    
-   2     | pfq-load -q2   |   ~27.5 Mpps   
-   3     | pfq-load -q3   |   ~28.0 Mpps   
-   4     | pfq-load -q4   |   ~27.4 Mpps   
+   1     | pfq-load -q1   |    15.48 Mpps    
+   2     | pfq-load -q2   |   ~26.97 Mpps   
+   3     | pfq-load -q3   |   ~29.13 Mpps   
+   4     | pfq-load -q4   |   ~29.13 Mpps   
 
 ### Traffic generation
 
