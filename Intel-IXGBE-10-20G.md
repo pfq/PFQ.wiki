@@ -75,7 +75,7 @@ Config
 
 * Xeon processor: `pfq-counters -c 64 -t 0.7.eth2:eth4`
 
-Note: this test is performed capturing traffic from two different boards.
+Note: this test is performed with a single thread capturing traffic from two different boards. IRQ affinity of the two NICs are _not_ overlapped.
 
   RSS    |     setup      |  Xeon-E51660     
 ---------|----------------|----------------
