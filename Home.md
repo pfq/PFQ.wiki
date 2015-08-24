@@ -36,10 +36,6 @@ User space libraries v5.x
     * [eDSL for C++11](http://pfq.github.io/PFQ/v5.x/lang/cpp/html/index.html)
     * [eDLS for Haskell](http://pfq.github.io/PFQ/v5.x/lang/haskell/index.html)
 
-Examples
-
-* pfq-counter
-
 Tools
 
 * [pfq-omatic](https://github.com/pfq/PFQ/wiki/PFqOmatic)
