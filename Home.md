@@ -21,20 +21,18 @@ User space libraries
     * [C++11 Library](http://pfq.github.io/PFQ/v4.x/api/cpp/html/index.html)
     * [Haskell Library](http://pfq.github.io/PFQ/v4.x/api/haskell/index.html)
 
-PFQ/lang v4.x
-
-* [eDSL for C++11](http://pfq.github.io/PFQ/v4.x/lang/cpp/html/index.html)
-* [eDLS for Haskell](http://pfq.github.io/PFQ/v4.x/lang/haskell/index.html)
+* PFQ/lang v4.x
+    * [eDSL for C++11](http://pfq.github.io/PFQ/v4.x/lang/cpp/html/index.html)
+    * [eDLS for Haskell](http://pfq.github.io/PFQ/v4.x/lang/haskell/index.html)
 
 * API v5.x
     * [C Library](http://pfq.github.io/PFQ/v5.x/api/c/html/index.html)
     * [C++11 Library](http://pfq.github.io/PFQ/v5.x/api/cpp/html/index.html)
     * [Haskell Library](http://pfq.github.io/PFQ/v5.x/api/haskell/index.html)
 
-PFQ/lang v5.x
-
-* [eDSL for C++11](http://pfq.github.io/PFQ/v5.x/lang/cpp/html/index.html)
-* [eDLS for Haskell](http://pfq.github.io/PFQ/v5.x/lang/haskell/index.html)
+* PFQ/lang v5.x
+    * [eDSL for C++11](http://pfq.github.io/PFQ/v5.x/lang/cpp/html/index.html)
+    * [eDLS for Haskell](http://pfq.github.io/PFQ/v5.x/lang/haskell/index.html)
 
 Examples
 
