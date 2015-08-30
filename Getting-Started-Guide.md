@@ -97,36 +97,17 @@ _master_ is the stable branch, while _experimental_ is the branch of the most re
 
 ## Satisfy Library Dependencies
 
-Before installing the framework, ensure the following Haskell libraries are installed:
-
-* filepath
-* directory
-* unix
-* clock
-* process
-* daemons
-* network
-* cmdargs
-* hslogger
-* ansi-terminal
-* storable-tuple
-* storablevector
-* data-default
-* semigroups
-* mtl
-* regex-posix
-* bytestring
-* split
+Before building the framework, ensure the Haskell libraries on which it depends are installed.
 
 You can use the cabal tool to install them. From the base directory launch the command:
 
-`cabal install --only-dep`
+`cabal install --only-dep pfq-framework.cabal`
 
 ## Build the software
 
 * To build and install the framework:
 
-`runhaskell Build.hs install --build Release`
+`runhaskell Build.hs install --buildType Release`
 
 The command configures, compiles and installs the framework satisfying the dependencies and the correct order to build of various components.
 
@@ -136,7 +117,7 @@ The command configures, compiles and installs the framework satisfying the depen
 
 Example:
 
-`runhaskell Build.hs install pfq.ko pfqd --build Release`
+`runhaskell Build.hs install pfq.ko pfqd --buildType Release`
 
 ## Software Components
 
@@ -146,11 +127,12 @@ The following components are currently part of the framework:
 * pfq-clib
 * pfq-cpplib
 * pfq-haskell-lib
-* pfq-counters-hs
+* pfq-hcounters
+* pfq-htest
 * irq-affinity
 * pfq-omatic
 * pfq-load
 * pfq-stress
 * pfqd
-* test
-* tool
+* tests
+* tools
