@@ -31,39 +31,16 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 
 PFQ is developed and tested on Linux Debian Jessie. 
 
-### Debian Jessie (Testing)
 
-To install GHC 7.8 on Debian Jessie the APT pinning is required. Pinning allows to install packages
-from one version (stable, testing, unstable) without the necessity of upgrading the entire system. 
+### Debian Stable (Jessie)
+
+Debian Jessie is currently the stable distribution. Accidentally GHC 7.8 is not yet available from the `stable` repository. 
+
+Hence it is recommended to either manually compile GHC or install it from a different repository. At the time of writing GHC 7.8 is available from `jessie-backports` repository and GHC 7.10 is available from the `testing` one.  
+
+To install a package from a different repository the APT pinning is required (which allows to install packages
+from one version (stable, testing, unstable) without the necessity of upgrading the entire system). 
 More information is available on [Debian](https://wiki.debian.org/AptPreferences) site.
-
-GHC 7.8 is currently available from the `experimental` distribution. 
-
-* Add the following line to apt source file (/etc/apt/sources.list)
-
-```
-deb http://ftp.debian.org/debian/ experimental main non-free contrib
-```
-
-* Update the list of packages
-
-```
-apt-get update
-``` 
-
-* Install GHC 7.8
-
-```
-apt-get install -t experimental ghc 
-```
-
-### Recent Debian Jessie (stable)
-
-Debian Jessie is currently the stable distribution. Accidentally GHC 7.8 is not yet available from the `stable` repository and is no more available from the `experimental` one (note: it is distributed with `sid` and I personally experienced problems pinning from this latter). 
-
-Hence it is recommended to either manually compile GHC from the source code or to switch to GHC 7.10, which, in turn, comes from the experimental release.
-
-In order to use GHC 7.10 to compile PFQ, ensure to be using the Stackage configuration available from the [nightly build](https://www.stackage.org/nightly/cabal.config).  
 
 ### Ubuntu 14.04.1 LTS (Trusty Tahr)
 
