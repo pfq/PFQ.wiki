@@ -81,7 +81,7 @@ You can use the cabal tool to install them. From the base directory launch the c
 `cabal install --only-dep pfq-framework.cabal`
 
 Because of the strict dependencies of package versions imposed by authors, it could happen that this command fails.
-To relax upper bounds limits try, instead, the following one:
+Hence, to relax upper bounds limits use the following one:
 
 `cabal install --only-dep --allow-newer pfq-framework.cabal`
 
