@@ -27,7 +27,7 @@ PFQ consists in a Linux Kernel module and user-space libraries, for the C, C++11
 * Alex and happy tool.
 * CMake and make.
 
-## Linux distributions
+## Linux distributions (GHC notes)
 
 PFQ is developed and tested on Linux Debian Jessie. 
 
