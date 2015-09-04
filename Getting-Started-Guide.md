@@ -119,31 +119,32 @@ targets:
     tools
 ```
 
-Example:
+For instance, to install pfq.ko and pfqd:
 
 `runhaskell Build.hs install pfq.ko pfqd --buildType=Release`
 
 ## Build the software in sandbox (to avoid Cabal Hell!)
 
-To avoid Cabal Hell, the SimpleBuilder supports building Haskell packages in a shared cabal sandbox.
+To avoid Cabal Hell, SimpleBuilder supports building Haskell packages in a shared cabal sandbox.
 
 First create a cabal sandbox with the following commands:
 
-`mkdir shared-sandbox`
+```
+mkdir shared-sandbox
+cabal sandbox init --sandbox=shared-sandbox
+```
 
-`cabal sandbox init --sandbox=shared-sandbox`
-
-Then, to satisfy the pfq-framework dependencies run:
+Then, to satisfy the the dependencies run:
 
 `cabal install --only-dep -j4 pfq-frmework.cabal`
 
 All the required libraries will be installed in the sandbox.
 
-After this you can build the framework with:
+After this you can simply build the framework with:
 
 `runhaskell Build.hs install --buildType=Release --sandbox=shared-sandbox`
 
-The PFQ Haskell library and packages will be installed in isolation within the specified sandbox directory.
+The PFQ Haskell library and packages will be installed in isolation within the specified sandbox folder.
 
 ## Software Components
 
