@@ -1,3 +1,5 @@
+# Table of Contents
+
 This guide covers the following topics:
 
 1. What is PFQ.
@@ -7,8 +9,6 @@ This guide covers the following topics:
 5. Satisfy library dependencies.
 6. Build the software.
 7. Software components. 
-
-***
 
 ## What is PFQ
 
