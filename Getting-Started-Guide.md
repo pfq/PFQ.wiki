@@ -66,7 +66,7 @@ Follow the instructions at [Stackage](http://www.stackage.org/install) site.
 
 ## Obtaining Source Codes
 
-Clone the source codes from the GitHub repository with The following line:
+Clone the source codes from the GitHub repository with the following command:
  
 `git clone https://github.com/pfq/PFQ.git`
 
@@ -80,8 +80,10 @@ You can use the cabal tool to install them. From the base directory launch the c
 
 `cabal install --only-dep pfq-framework.cabal`
 
-Because of the dependencies of package imposed by authors, it could happen that this command fails.
-Hence, to relax upper bounds limits you might want to use the --allow-newer option:
+Because of the dependencies of packages imposed by authors, this command may fails (e.g. if the user
+has installed more recent versions of the libraries).
+
+Hence, to relax upper bounds limits you might want to use the --allow-newer cabal option:
 
 `cabal install --only-dep --allow-newer pfq-framework.cabal`
 
@@ -92,11 +94,30 @@ Hence, to relax upper bounds limits you might want to use the --allow-newer opti
 
 `runhaskell Build.hs install --buildType=Release`
 
-The command configures, compiles and installs the framework satisfying the dependencies and the correct order to build of various components.
+The command configures, compiles and installs the framework satisfying the dependencies and the correct order of build of various components.
 
 * Alternatively, you can specify the list of components you want to build from the command line. The following command shows the targets available:
 
-`runhaskell Build.hs show`
+```
+runhaskell Build.hs show
+
+targets:
+    pfq.ko
+    pfq-clib
+    pfq-cpplib
+    pfq-haskell-lib
+    pfq-pcap-1.3.0
+    pfq-pcap-1.7.4
+    pfq-hcounters
+    pfq-htest
+    irq-affinity
+    pfq-omatic
+    pfq-load
+    pfq-stress
+    pfqd
+    tests
+    tools
+```
 
 Example:
 
