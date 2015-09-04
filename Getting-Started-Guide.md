@@ -102,7 +102,7 @@ Example:
 
 `runhaskell Build.hs install pfq.ko pfqd --buildType=Release`
 
-## Build the software in a shared sandbox (Cabal Hell!)
+## Build the software in sandbox (to avoid Cabal Hell!)
 
 To avoid Cabal Hell, the SimpleBuilder supports building Haskell packages in a shared cabal sandbox.
 
