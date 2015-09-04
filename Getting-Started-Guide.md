@@ -80,8 +80,8 @@ You can use the cabal tool to install them. From the base directory launch the c
 
 `cabal install --only-dep pfq-framework.cabal`
 
-Because of the strict dependencies of package versions imposed by authors, it could happen that this command fails.
-Hence, to relax upper bounds limits use the following one:
+Because of the dependencies of package imposed by authors, it could happen that this command fails.
+Hence, to relax upper bounds limits you might want to use the --allow-newer option:
 
 `cabal install --only-dep --allow-newer pfq-framework.cabal`
 
@@ -102,7 +102,7 @@ Example:
 
 `runhaskell Build.hs install pfq.ko pfqd --buildType=Release`
 
-## Build the software in a shared sandbox (avoid Cabal Hell!)
+## Build the software in a shared sandbox (Cabal Hell :rage:!)
 
 To avoid Cabal Hell, the SimpleBuilder supports building Haskell packages in cabal sandboxes.
 
