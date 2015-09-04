@@ -90,7 +90,7 @@ Hence, to relax upper bounds limits use the following one:
 
 * To build and install the framework:
 
-`runhaskell Build.hs install --buildType Release`
+`runhaskell Build.hs install --buildType=Release`
 
 The command configures, compiles and installs the framework satisfying the dependencies and the correct order to build of various components.
 
@@ -100,7 +100,7 @@ The command configures, compiles and installs the framework satisfying the depen
 
 Example:
 
-`runhaskell Build.hs install pfq.ko pfqd --buildType Release`
+`runhaskell Build.hs install pfq.ko pfqd --buildType=Release`
 
 ## Build the software within Cabal sandbox (avoid Cabal Hell!)
 
@@ -119,7 +119,7 @@ All the required libraries will be installed in the sandbox.
 
 After this you can build the framework with:
 
-`runhaskell Build.hs install --buildType Release --sandbox=shared-sandbox`
+`runhaskell Build.hs install --buildType=Release --sandbox=shared-sandbox`
 
 The PFQ Haskell library and packages will be installed in isolation within the specified sandbox directory.
 
