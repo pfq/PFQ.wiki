@@ -112,9 +112,9 @@ You first need to create a cabal sandbox with the following commands:
 
 `cabal sandbox init --sandbox=shared-sandbox`
 
-Then you satisfy the pfq-framework dependency, running:
+Then, to satisfy the pfq-framework dependencies run:
 
-`cabal install --only-dep -j4`
+`cabal install --only-dep -j4 pfq-frmework.cabal`
 
 All the required libraries will be installed in the sandbox.
 
