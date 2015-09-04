@@ -108,8 +108,8 @@ To avoid Cabal Hell, the SimpleBuilder supports building Haskell packages in cab
 
 You first need to create a cabal sandbox with the following commands:
 
-`mkdir shared-sandbox`
-`cabal sandbox init --sandbox=shared-sandbox`
+`mkdir shared-sandbox
+ cabal sandbox init --sandbox=shared-sandbox`
 
 Then you satisfy the pfq-framework dependency, running:
 
