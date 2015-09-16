@@ -136,7 +136,7 @@ cabal sandbox init --sandbox=shared-sandbox
 
 Then, to satisfy the the dependencies run:
 
-`cabal install --only-dep -j4 pfq-frmework.cabal`
+`cabal install --only-dep -j4 pfq-framework.cabal`
 
 All the required libraries will be installed in the sandbox.
 
