@@ -13,17 +13,16 @@ description:    Functional Networking Framework for Multi-core Architectures
 author:         Nicola Bonelli <nicola@pfq.io>
 license:        GPL
 depends:        crc16
-vermagic:       3.16-2-amd64 SMP mod_unload modversions 
-parm:           skb_pool_size:int
-parm:           direct_capture: Direct capture packets: (0 default) (int)
+vermagic:       3.16.0-4-amd64 SMP mod_unload modversions
 parm:           capture_incoming: Capture incoming packets: (1 default) (int)
 parm:           capture_outgoing: Capture outgoing packets: (0 default) (int)
-parm:           cap_len: Default capture length (bytes) (int)
-parm:           max_len: Maximum transmission length (default=1514 bytes) (int)
-parm:           max_queue_slots: Max Queue slots (default=226144) (int)
-parm:           batch_len: Batch queue length (int)
-parm:           tx_max_retry: Transmission max retry (default=1024)
+parm:           capt_slot_size: Maximum capture length (bytes) (int)
+parm:           xmit_slot_size: Maximum transmission length (default=1514 bytes) (int)
+parm:           capt_batch_len: Capture batch queue length (int)
+parm:           xmit_batch_len: Transmit batch queue length (int)
 parm:           vl_untag: Enable vlan untagging (default=0) (int)
+parm:           skb_pool_size: Socket buffer pool size (default=1024) (int)
+parm:           tx_affinity: Tx threads cpus' affinity (array of int)
 ```
 
 ### Performance
