@@ -25,7 +25,7 @@ Config
 {
     pfq_module   = "/opt/PFQ/kernel/pfq.ko",
 
-    pfq_options  = [ "direct_capture=1", "capture_incoming=0", "batch_len=32", "recycle_len=256" ],
+    pfq_options  = [ "capture_incoming=0", "capt_batch_len=32", "xmit_batch_len=128", "skb_pool_size=256" ],
 
     exclude_core = [],
 
@@ -93,7 +93,7 @@ Note: this test is performed with a single thread capturing traffic from two dif
   TSS    |     setup      |   Tx (Xeon)    | TX Speed (i7)
 ---------|----------------|----------------|------------
    1     |     -k 1       |     7.5 Mpps   |   9.5 Mpps
-   2     |     -k 1,2     |    14.3 Mpps   |  13.8 Mpps
+   2     |     -k 1,2     |    14.8 Mpps   |  13.8 Mpps
    3     |    -k 1,2,3    |    14.8 Mpps   |  13.0 Mpps
    4     |  -k 1,2,3,4    |    14.8 Mpps   |      - 
 
