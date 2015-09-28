@@ -27,15 +27,16 @@ parm:           tx_affinity: Tx threads cpus' affinity (array of int)
 
 ### Performance
 
-PFQ provides similar performance to that of PF_RING-DNA and Netmap, while maintaining the total flexibility of the software and the full compatibility with a plethora of network device drivers.
+PFQ provides similar performance to that of PF_RING-DNA and Netmap, while maintaining a total flexible design and the full compatibility with a plethora of network device drivers.
 
-The software acceleration is achieved with a total lock-free architecture and by overloading certain kernel functions at compile with more efficient implementations. Additional information is available in the section [_pfq-omatic_](https://github.com/pfq/PFQ/wiki/pfq-omatic). 
+The software acceleration is achieved with a lock-free architecture and by overloading certain kernel functions at compile with more efficient implementations. Additional information is available in the section [_pfq-omatic_](https://github.com/pfq/PFQ/wiki/pfq-omatic). 
 
 PFQ takes advantage from:
 
 * A total lock-free architecture on the fast-data path.
 * Efficient implementations of queues (MPSC, SPMC) with amortized atomic operations.
-* Reduced traffic of coherence among cores.
+* Reduced inter-cache traffic (cache coherence) among cores.
 * Ad-hoc socket buffer memory allocator.
+* Shared memory between user and kernel space on-top-of HugePages.
 * Lightweight sparse counters.
 * No false-sharing.
