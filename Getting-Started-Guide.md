@@ -34,12 +34,12 @@ PFQ is developed and tested on Linux Debian Jessie.
 
 ### Debian Stable (Jessie)
 
-Debian Jessie is currently the stable distribution. Accidentally GHC 7.8 is not yet available from the `stable` repository. 
+Debian Jessie is the current stable distribution. 
+Accidentally the GHC 7.8 Haskell compiler (or higher) is required to build the framework and is not yet available from the `stable` repository. 
+Hence it is recommended to either manually compile/install GHC or obtain it from a different repository. At the time of writing GHC 7.10 is available from `jessie-backports`.  
 
-Hence it is recommended to either manually compile GHC or install it from a different repository. At the time of writing GHC 7.8 is available from `jessie-backports` repository and GHC 7.10 is available from the `testing` one.  
-
-To install a package from a different repository the APT pinning is required (which allows to install packages
-from one version (stable, testing, unstable) without the necessity of upgrading the entire system). 
+To get a package from a different repository the APT pinning allows to install packages
+from one version (stable, testing, unstable) without the necessity of upgrading the entire system. 
 More information is available on [Debian](https://wiki.debian.org/AptPreferences) site.
 
 ### Ubuntu 14.04.1 LTS (Trusty Tahr)
@@ -70,20 +70,20 @@ Clone the source codes from the GitHub repository with the following command:
  
 `git clone https://github.com/pfq/PFQ.git`
 
-_master_ is the stable branch, while _experimental_ is the branch of the most recent version (possibly untested).
+The _master_ brach is the stable one, while the _experimental_ is the branch of the most recent version (possibly untested).
 
 ## Satisfy Library Dependencies
 
-Before building the framework, ensure the Haskell libraries on which it depends are installed.
+Before building the framework ensure that the Haskell libraries upon which it depends are installed. You can use the cabal tool to install them. 
 
-You can use the cabal tool to install them. From the base directory launch the command:
+From the base directory launch the command:
 
 `cabal install --only-dep pfq-framework.cabal`
 
-Because of the dependencies of packages imposed by authors, this command may fails (e.g. if the user
-has installed more recent versions of the libraries).
+Because of the dependencies of packages set by authors, this command may fails (e.g. if the user
+has installed more recent versions).
 
-Hence, to relax upper bounds limits you might want to use the --allow-newer cabal option:
+Hence, to relax upper bounds limits you might try to use the --allow-newer cabal option:
 
 `cabal install --only-dep --allow-newer pfq-framework.cabal`
 
@@ -94,7 +94,7 @@ Hence, to relax upper bounds limits you might want to use the --allow-newer caba
 
 `runhaskell Build.hs install --buildType=Release`
 
-The command configures, compiles and installs the framework satisfying the dependencies and the correct order of build of various components.
+The command configures, compiles and installs PFQ framework satisfying the dependencies and the correct order of build of various components.
 
 * Alternatively, you can specify the list of components you want to build from the command line. The following command shows the targets available:
 
@@ -119,11 +119,11 @@ targets:
     tools
 ```
 
-For instance, to install pfq.ko and pfqd:
+For example, to install pfq.ko and pfqd:
 
 `runhaskell Build.hs install pfq.ko pfqd --buildType=Release`
 
-## Build the software in sandbox (to avoid Cabal Hell!)
+## Build the software in sandbox!
 
 To avoid Cabal Hell, SimpleBuilder supports building Haskell packages in a shared cabal sandbox.
 
