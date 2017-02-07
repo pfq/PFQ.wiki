@@ -1,4 +1,4 @@
-![pfq-logo](http://pfq.github.io/PFQ/images/pfq-io.png)
+![pfq-logo](http://pfq.github.io/PFQ/images/pfq-io-new.png)
 
 PFQ is a functional networking framework designed for the Linux operating system that allows efficient packet capture/transmission, in-kernel functional processing and packet steering across sockets/end-points.
 
