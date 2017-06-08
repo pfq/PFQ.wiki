@@ -9,20 +9,22 @@ PFQ works by registering itself as a network sniffer (as PF_PACKET), or through 
 ### Module parameters
 
 ```
+ilename:       /opt/PFQ/kernel/./pfq.ko
 description:    Functional Networking Framework for Multi-core Architectures
 author:         Nicola Bonelli <nicola@pfq.io>
 license:        GPL
-depends:        crc16
-vermagic:       3.16.0-4-amd64 SMP mod_unload modversions
-parm:           capture_incoming: Capture incoming packets: (1 default) (int)
-parm:           capture_outgoing: Capture outgoing packets: (0 default) (int)
-parm:           capt_slot_size: Maximum capture length (bytes) (int)
-parm:           xmit_slot_size: Maximum transmission length (default=1514 bytes) (int)
+depends:        
+vermagic:       4.9.16-beba SMP mod_unload modversions 
+parm:           tx_retry:int
+parm:           max_slot_size: Maximum socket slot size (default=2048 bytes) (int)
+parm:           max_pool_size: Maximum socket buffer pool size (default=2048) (int)
 parm:           capt_batch_len: Capture batch queue length (int)
 parm:           xmit_batch_len: Transmit batch queue length (int)
-parm:           vl_untag: Enable vlan untagging (default=0) (int)
-parm:           skb_pool_size: Socket buffer pool size (default=1024) (int)
-parm:           tx_affinity: Tx threads cpus' affinity (array of int)
+parm:           vlan_untag: Enable vlan untagging (default=0) (int)
+parm:           skb_tx_pool_size: Socket buffer Tx pool size (default=1024) (int)
+parm:           skb_rx_pool_size: Socket buffer Rx pool size (default=1024) (int)
+parm:           tx_cpu: Tx k-threads cpu (array of int)
+parm:           tx_rety: Tx retry attempts (default 1)
 ```
 
 ### Performance
