@@ -14,16 +14,16 @@ Kernel space
 
 * [PFQ Kernel Module](https://github.com/pfq/PFQ/wiki/PFQ-Kernel-Module)
 
-User space libraries (v5.x)
+User space libraries (v6.x)
 
 * API
-    * [C Library](http://pfq.github.io/PFQ/v5.x/api/c/html/index.html)
-    * [C++11 Library](http://pfq.github.io/PFQ/v5.x/api/cpp/html/index.html)
-    * [Haskell Library](http://pfq.github.io/PFQ/v5.x/api/haskell/index.html)
+    * [C Library](http://pfq.github.io/PFQ/v6.x/api/c/html/index.html)
+    * [C++11 Library](http://pfq.github.io/PFQ/v6.x/api/cpp/html/index.html)
+    * [Haskell Library](http://pfq.github.io/PFQ/v6.x/api/haskell/index.html)
 
 * pfq-lang
-    * [eDSL for C++11](http://pfq.github.io/PFQ/v5.x/lang/cpp/html/index.html)
-    * [eDLS for Haskell](http://pfq.github.io/PFQ/v5.x/lang/haskell/index.html)
+    * [eDSL for C++11](http://pfq.github.io/PFQ/v6.x/lang/cpp/html/index.html)
+    * [eDLS for Haskell](http://pfq.github.io/PFQ/v6.x/lang/haskell/index.html)
 
 Tools
 
