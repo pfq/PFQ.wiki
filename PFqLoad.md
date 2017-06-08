@@ -37,51 +37,91 @@ The following example shows a typical configuration for the **Intel** **ixgbe** 
 
 ```
 #
-# PFQ config file
+# PFQ configuration file
 #
 
-Config
-{
-    pfq_module   = "/opt/PFQ/kernel/pfq.ko",
 
-    pfq_options  = [ "direct_capture=1", "capture_incoming=0", "batch_len=32", "skb_pool_size=1024" ],
+pfq_module  :   "/opt/PFQ/kernel/pfq.ko"                                                  
 
-    exclude_core = [],
+pfq_options :   [ "capt_batch_len=127"
+                , "xmit_batch_len=127"
+                , "skb_tx_pool_size=1024"
+                , "skb_rx_pool_size=1024"
+                , "tx_retry=256"
+                ]
 
-    irq_affinity = ["naive"],
+exclude_core:   []
+irq_affinity:   ["multiple/1" ]
+cpu_governor:   "performance"
 
-    drivers =
-    [
-        Driver
-        {
-            drvmod  = "/opt/ixgbe/src/ixgbe.ko",
-            drvopt  = [ "LRO=0,0", "DCA=1,1", "AtrSampleRate=0,0" ],
 
-            devices =
-            [
-               Device
-               {
-                   devname  = "eth2",
-                   devspeed = Just 10000,
-                   flowctrl = No,
-                   ethopt   = [("-G", "tx", 768),
-                               ("-C", "tx-frames-irq", 1024),
-                               ("-C", "rx-usecs", 50)]
-               },
-               Device
-               {
-                   devname  = "eth3",
-                   devspeed = Just 10000,
-                   flowctrl = No,
-                   ethopt   = [("-G", "tx", 768),
-                               ("-C", "tx-frames-irq", 1024),
-                               ("-C", "rx-usecs", 50)]
-               }
-            ]
-        }
-    ]
-}
+drivers:
+  - drvmod:         "/opt/ixgbe-5.0.4/src/ixgbe.ko"
+    drvopt:         [
+                      "LRO=0,0,0,0"
+                    , "MDD=0,0,0,0"
+                    , "FCoE=0,0,0,0"
+                    , "DCA=1,1,1,1"
+                    , "AtrSampleRate=0,0,0,0"
+                    , "InterruptThrottleRate=1,1,1,1"
+                    , "VEPA=0,0,0,0"
+                    ] 
+    pci : [ 
+            ["8086:10fb", "e6.b=2e"]
+          , ["8086:151c", "e6.b=2e"]
+          ] 
 
+    instances:      2
+    devices: 
+        - devname  : "enp2s0f0"
+          devspeed : 10000
+          channels : null
+          flowctrl : no
+          ethopt   : [ 
+                        ["-G", "rx 256"] 
+                      , ["-G", "tx 768"] 
+                      , ["-C", "tx-frames-irq 512"]
+                      , ["-C", "rx-usecs 30"]
+                      , ["-K", "rx off"]
+                      , ["-X", "hkey 65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da" ]
+                     ] 
+        - devname  : "enp2s0f1"
+          devspeed : 10000
+          channels : null
+          flowctrl : no
+          ethopt   : [ 
+                        ["-G", "rx 256"] 
+                      , ["-G", "tx 768"] 
+                      , ["-C", "tx-frames-irq 512"]
+                      , ["-C", "rx-usecs 30"]
+                      , ["-K", "rx off"]
+                      , ["-X", "hkey 65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da" ]
+                     ]
+
+        - devname  : "ens1f0"
+          devspeed : 10000
+          channels : 1
+          flowctrl : no
+          ethopt   : [ 
+                        ["-G", "rx 256"] 
+                      , ["-G", "tx 768"] 
+                      , ["-C", "tx-frames-irq 512"]
+                      , ["-C", "rx-usecs 30"]
+                      , ["-K", "rx off"]
+                      , ["-X", "hkey 65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da" ]
+                     ] 
+        - devname  : "ens1f1"
+          devspeed : 10000
+          channels : 1
+          flowctrl : no
+          ethopt   : [ 
+                        ["-G", "rx 256"] 
+                      , ["-G", "tx 768"] 
+                      , ["-C", "tx-frames-irq 512"]
+                      , ["-C", "rx-usecs 30"]
+                      , ["-K", "rx off"]
+                      , ["-X", "hkey 65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da" ]
+                     ]
 ```
 
 ## Example
@@ -89,37 +129,114 @@ Config
 Load PFQ and configure the system to use 3 hardware queues:
 
 ```
-root :: ~ -> pfq-load -q 3
+-> pfq-load -q2 --force
+Using /root/.pfq.conf.yaml config...
 Unloading ixgbe...
 -> /sbin/rmmod ixgbe
 Unloading pfq...
 -> /sbin/rmmod pfq
-Loading /opt/PFQ/kernel/pfq.ko...
--> /sbin/insmod /opt/PFQ/kernel/pfq.ko direct_capture=1 capture_incoming=0 prefetch_len=8 recycle_len=16000
+-> /usr/bin/cpufreq-set -g performance -c 0
+-> /usr/bin/cpufreq-set -g performance -c 1
+-> /usr/bin/cpufreq-set -g performance -c 2
+-> /usr/bin/cpufreq-set -g performance -c 3
+-> /usr/bin/cpufreq-set -g performance -c 4
+-> /usr/bin/cpufreq-set -g performance -c 5
+-> /usr/bin/cpufreq-set -g performance -c 6
+-> /usr/bin/cpufreq-set -g performance -c 7
+Loading pfq [/sbin/insmod /opt/PFQ/kernel/pfq.ko capt_batch_len=127 xmit_batch_len=127 skb_tx_pool_size=1024 skb_rx_pool_size=1024 tx_retry=256]
+-> /sbin/insmod /opt/PFQ/kernel/pfq.ko capt_batch_len=127 xmit_batch_len=127 skb_tx_pool_size=1024 skb_rx_pool_size=1024 tx_retry=256
 Unloading vanilla/standard drivers...
-Loading /opt/ixgbe/src/ixgbe.ko...
--> /sbin/insmod /opt/ixgbe/src/ixgbe.ko LRO=0,0 DCA=1,1 AtrSampleRate=0,0 RSS=3,3
-Activating eth2...
--> /sbin/ifconfig eth2 up
-Disabling flow control for eth2...
--> /sbin/ethtool -A eth2 autoneg off rx off tx off
-Setting speed (10000) for eth2...
--> /sbin/ethtool -s eth2 speed 10000 duplex full
-Activating eth3...
--> /sbin/ifconfig eth3 up
-Disabling flow control for eth3...
--> /sbin/ethtool -A eth3 autoneg off rx off tx off
-Setting speed (10000) for eth3...
--> /sbin/ethtool -s eth3 speed 10000 duplex full
+Loading /opt/ixgbe-5.0.4/src/ixgbe.ko ["LRO=0,0,0,0","MDD=0,0,0,0","FCoE=0,0,0,0","DCA=1,1,1,1","AtrSampleRate=0,0,0,0","InterruptThrottleRate=1,1,1,1","VEPA=0,0,0,0","RSS=2,2"]
+-> /sbin/insmod /opt/ixgbe-5.0.4/src/ixgbe.ko LRO=0,0,0,0 MDD=0,0,0,0 FCoE=0,0,0,0 DCA=1,1,1,1 AtrSampleRate=0,0,0,0 InterruptThrottleRate=1,1,1,1 VEPA=0,0,0,0 RSS=2,2
+Activating enp2s0f0...
+-> /sbin/ifconfig enp2s0f0 up
+Setting speed (10000) for enp2s0f0...
+-> /sbin/ethtool -s enp2s0f0 speed 10000 duplex full autoneg off
+Cannot set new settings: Invalid argument
+  not setting speed
+  not setting duplex
+  not setting autoneg
+Enabling flow control for enp2s0f0...
+-> /sbin/ethtool -A enp2s0f0 autoneg off rx off tx off
+autoneg unmodified, ignoring
+Setting channels to 2...
+-> /sbin/ethtool -L enp2s0f0 combined 2
+combined unmodified, ignoring
+no channel parameters changed, aborting
+current values: tx 0 rx 0 other 1 combined 2
+-> /sbin/ethtool -G enp2s0f0 rx 256
+-> /sbin/ethtool -G enp2s0f0 tx 768
+-> /sbin/ethtool -C enp2s0f0 tx-frames-irq 512
+-> /sbin/ethtool -C enp2s0f0 rx-usecs 30
+-> /sbin/ethtool -K enp2s0f0 rx off
+-> /sbin/ethtool -X enp2s0f0 hkey 65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da
+Activating enp2s0f1...
+-> /sbin/ifconfig enp2s0f1 up
+Setting speed (10000) for enp2s0f1...
+-> /sbin/ethtool -s enp2s0f1 speed 10000 duplex full autoneg off
+Cannot set new settings: Invalid argument
+  not setting speed
+  not setting duplex
+  not setting autoneg
+Enabling flow control for enp2s0f1...
+-> /sbin/ethtool -A enp2s0f1 autoneg off rx off tx off
+Setting channels to 2...
+-> /sbin/ethtool -L enp2s0f1 combined 2
+combined unmodified, ignoring
+no channel parameters changed, aborting
+current values: tx 0 rx 0 other 1 combined 2
+-> /sbin/ethtool -G enp2s0f1 rx 256
+-> /sbin/ethtool -G enp2s0f1 tx 768
+-> /sbin/ethtool -C enp2s0f1 tx-frames-irq 512
+-> /sbin/ethtool -C enp2s0f1 rx-usecs 30
+-> /sbin/ethtool -K enp2s0f1 rx off
+-> /sbin/ethtool -X enp2s0f1 hkey 65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da
+Activating ens1f0...
+-> /sbin/ifconfig ens1f0 up
+Setting speed (10000) for ens1f0...
+-> /sbin/ethtool -s ens1f0 speed 10000 duplex full autoneg off
+Enabling flow control for ens1f0...
+-> /sbin/ethtool -A ens1f0 autoneg off rx off tx off
+Setting channels to 1...
+-> /sbin/ethtool -L ens1f0 combined 1
+-> /sbin/ethtool -G ens1f0 rx 256
+-> /sbin/ethtool -G ens1f0 tx 768
+-> /sbin/ethtool -C ens1f0 tx-frames-irq 512
+-> /sbin/ethtool -C ens1f0 rx-usecs 30
+-> /sbin/ethtool -K ens1f0 rx off
+-> /sbin/ethtool -X ens1f0 hkey 65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da
+Activating ens1f1...
+-> /sbin/ifconfig ens1f1 up
+Setting speed (10000) for ens1f1...
+-> /sbin/ethtool -s ens1f1 speed 10000 duplex full autoneg off
+Enabling flow control for ens1f1...
+-> /sbin/ethtool -A ens1f1 autoneg off rx off tx off
+Setting channels to 1...
+-> /sbin/ethtool -L ens1f1 combined 1
+-> /sbin/ethtool -G ens1f1 rx 256
+-> /sbin/ethtool -G ens1f1 tx 768
+-> /sbin/ethtool -C ens1f1 tx-frames-irq 512
+-> /sbin/ethtool -C ens1f1 rx-usecs 30
+-> /sbin/ethtool -K ens1f1 rx off
+-> /sbin/ethtool -X ens1f1 hkey 65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da:65:da
+-> /usr/bin/setpci -v -d "8086:10fb" "e6.b=2e"
+0000:02:00.0 @e6 2e
+0000:02:00.1 @e6 2e
+-> /usr/bin/setpci -v -d "8086:151c" "e6.b=2e"
+0000:04:00.1 @e6 2e
+0000:04:00.0 @e6 2e
 Setting irq affinity...
--> irq-affinity -f 0  -a round-robin -m TxRx eth2 eth3
-Setting binding for device eth2 (Just TxRx):
-   irq 90 -> core 0
-   irq 91 -> core 1
-   irq 92 -> core 2
-Setting binding for device eth3 (Just TxRx):
-   irq 94 -> core 3
-   irq 95 -> core 4
-   irq 96 -> core 5
+-> pfq-affinity -f 0  -a multiple/1 -m TxRx enp2s0f0 enp2s0f1 ens1f0 ens1f1
+Setting binding for device enp2s0f0 (Just TxRx):
+   irq 48 -> core 0 {mask = 1}
+   irq 49 -> core 1 {mask = 2}
+Setting binding for device enp2s0f1 (Just TxRx):
+   irq 52 -> core 2 {mask = 4}
+   irq 53 -> core 3 {mask = 8}
+Setting binding for device ens1f0 (Just TxRx):
+   irq 56 -> core 4 {mask = 10}
+Setting binding for device ens1f1 (Just TxRx):
+   irq 58 -> core 5 {mask = 20}
 PFQ ready.
+
 ```
