@@ -9,13 +9,12 @@ PFQ works by registering itself as a network sniffer (as PF_PACKET), or through 
 ### Module parameters
 
 ```
-ilename:       /opt/PFQ/kernel/./pfq.ko
+filename:       /opt/PFQ/kernel/./pfq.ko
 description:    Functional Networking Framework for Multi-core Architectures
 author:         Nicola Bonelli <nicola@pfq.io>
 license:        GPL
 depends:        
-vermagic:       4.9.16-beba SMP mod_unload modversions 
-parm:           tx_retry:int
+vermagic:       4.9.0-1-amd64 SMP mod_unload modversions 
 parm:           max_slot_size: Maximum socket slot size (default=2048 bytes) (int)
 parm:           max_pool_size: Maximum socket buffer pool size (default=2048) (int)
 parm:           capt_batch_len: Capture batch queue length (int)
@@ -24,7 +23,7 @@ parm:           vlan_untag: Enable vlan untagging (default=0) (int)
 parm:           skb_tx_pool_size: Socket buffer Tx pool size (default=1024) (int)
 parm:           skb_rx_pool_size: Socket buffer Rx pool size (default=1024) (int)
 parm:           tx_cpu: Tx k-threads cpu (array of int)
-parm:           tx_rety: Tx retry attempts (default 1)
+parm:           tx_retry: Tx retry attempts (default 1) (int)
 ```
 
 ### Performance
