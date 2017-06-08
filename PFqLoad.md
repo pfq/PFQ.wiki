@@ -11,7 +11,8 @@
 ## Command line options
 
 ```
-pfq-load 4.1
+-> pfq-load --help
+pfq-load (PFQ 6.0.0)
 
 pfq-load [OPTIONS] [ITEM]
 
@@ -20,9 +21,11 @@ Common flags:
   -k --kmodule=ITEM     Override the kmodule specified in config file
   -a --algorithm=ITEM   Irq affinity algorithm: naive, round-robin, even,
                         odd, all-in:id, comb:id
-  -f --first-core=NUM   First core used for irq affinity
+  -g --governor=ITEM    Set cpufreq governor
+     --first-core=NUM   First core used for irq affinity
   -e --exclude=CORE     Exclude core from irq affinity
-  -q --queues=INT       Specify hardware queues (i.e. Intel RSS)
+  -q --queues=INT       Specify hardware channels (i.e. Intel RSS)
+     --force            Force PFQ reload!
   -? --help             Display help message
   -V --version          Print version information
      --numeric-version  Print just the version number
