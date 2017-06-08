@@ -85,3 +85,59 @@
 
  * Improved stability in packet transmission.
  * Bug fixes.
+
+## PFQ 5.0
+
+ * Steering enhanced through the use of weights.
+ * General improvements of user-space tools.
+ * HugePages support enabled by default.
+ * New binding format for user tools.
+ * Packet transmission improved.
+ * API simplified and clean.
+ * Stats of memory pool improved.
+ * Support for i40e driver added.
+ * New declarative syntax for pfqd config.
+ * Performance improvements.
+ * Regressions fixed.
+ * Code cleanup.
+ * Bugs fixed.
+
+
+## PFQ 5.1
+
+ * Monadic state and skb mark enabled for DSL.
+ * General and performance improvements.
+ * Bug fixes.
+
+
+## PFQ 5.2
+
+ * Transmission APIs updated.
+ * Transmission performance improvements.
+ * Bug fixes.
+
+## PFQ 6.0
+
+ * Experimental pfq-lang compiler released.
+ * API extended with setGroupComputationFromString,
+   setGroupComputationFromJSON...
+ * Internal Fanout monad extended with
+   DoubleSteering.
+ * Pfq-lang: expressions are now JSON serializable.
+ * Pfq-lang: native CIDR type added.
+ * Pfq-lang: do notation implemented.
+ * Pfq-lang: new steering functions:
+    * `steer_rrobin`
+    * `steer_rss`
+    * `steer_mac`
+    * `steer_p2p`
+    * `double_steer_field`
+    * `double_steer_ip`
+    * `double_steer_mac`
+    * `steer_field_symmetric`
+    * `steer_local_ip`
+    * `steer_local_link`
+    * `detour`
+ * Transmission APIs updated.
+ * General improvements.
+ * Regressions and bugs fixes.
