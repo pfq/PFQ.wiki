@@ -66,7 +66,7 @@ Config
 
   RSS    |     setup      |  Xeon-E51660   | Xeon X5650   | i7-2600     
 ---------|----------------|----------------|--------------|-----------
-   1     | pfq-load -q1   |      8.3 Mpp   |  5.72 Mpps   |  6.4  Mpps 
+   1     | pfq-load -q1   |      8.3 Mpp   |  5.72 Mpps   |  6.4 Mpps 
    2     | pfq-load -q2   |   ~14.8 Mpps   |  10.6 Mpps   | 12.1 Mpps
    3     | pfq-load -q3   |   ~14.8 Mpps   | ~14.8 Mpps   | 14.6 Mpps
    4     | pfq-load -q4   |   ~14.8 Mpps   | ~14.8 Mpps   | 14.4 Mpps
