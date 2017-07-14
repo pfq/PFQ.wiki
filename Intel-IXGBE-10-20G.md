@@ -100,7 +100,7 @@ Note: this test is performed with a single thread capturing traffic from two dif
 
 ## Test Multiple Threads
 
-The traffic is balanced across 2 (or more) user-space threads with the PFQ/lang function `steer_flow`. Additional steering functions are described in [PFQ/lang wiki] (http://pfq.github.io/PFQ/lang/haskell/Network-PFq-Default.html).
+The traffic is balanced across 2 (or more) user-space threads with the PFQ/lang function `steer_flow`. Additional steering functions are described in [PFQ/lang wiki] (http://www.pfq.io/v6.x/lang/haskell/Network-PFQ-Lang-Default.html).
 
 * traffic generated: 60 bytes long UDP packets with random IP addresses, at 14.8Mpps
 * capture tool: user/tool/pfq-counters
