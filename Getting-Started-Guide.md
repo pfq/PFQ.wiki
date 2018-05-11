@@ -26,8 +26,7 @@ with programmable fanout.
 * Kernel headers, required to compile modules for your kernel.                                                                                                                                
 * A gcc compiler, the one used to compile the kernel in use.                                                                                                                                  
 * A g++ compiler (g++-4.8/clang-3.4 or higher), for user-space tools and libraries.                                                                                                           
-* The Haskell stack tool [haskell-stack](https://docs.haskellstack.org/en/stable/README/)                                                                                                     
-* Alex and happy tool.                                                                                                                                                                        
+* The Haskell stack tool [haskell-stack](https://docs.haskellstack.org/en/stable/README/)                                                                                                                                                                                                                                                                       
 * CMake, make, autoconf.                                                                                                                                                                      
 * Flex and bison.                                                                                                                                                                             
                                                                                                                                                                                               
