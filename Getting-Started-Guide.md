@@ -2,7 +2,7 @@
                                                                                                                                                                                               
 This guide covers the following topics:                                                                                                                                                       
                                                                                                                                                                                               
-1. What is PFQ.                                                                                                                                                                               
+1. What is PFQ?                                                                                                                                                                               
 2. HW and SW Requirements.                                                                                                                                                                    
 3. Haskell and Linux Distributions.                                                                                                                                                           
 4. Obtaining source codes.                                                                                                                                                                    
@@ -15,8 +15,7 @@ This guide covers the following topics:
 PFQ is a multi-language network framework designed for the Linux Operating System and the Linux Kernel 3.x (or higher). It is highly optimized for multi-core processors,                     
 as well as for network devices equipped with multiple hardware queues (i.e. Intel 82599 10G).                                                                                                 
                                                                                                                                                                                               
-PFQ consists in a Linux Kernel module, user-space libraries, for the C, C++11/14, Haskell languages and native support for accelerated libpcap library                                        
-with programmable fanout.                                                                                                                                                                     
+PFQ consists in a Linux Kernel module, user-space libraries, for the C, C++11/14, Haskell languages and native support for the accelerated libpcap library with programmable fanout.                                                                                                                                                                     
                                                                                                                                                                                               
                                                                                                                                                                                               
 ## HW and SW Requirements                                                                                                                                                                     
@@ -33,10 +32,9 @@ with programmable fanout.
                                                                                                                                                                                               
 ### Haskell and Linux Distributions (PIE)                                                                                                                                                     
                                                                                                                                                                                               
-We recommend you to install GHC compiler following the instructions at [Stackage](http://www.stackage.org/install) site.                                                                      
+We recommend you to install the stack Haskell tool following the instructions at [Stackage](http://www.stackage.org/install) site.                                                                      
                                                                                                                                                                                               
-If you plan to install the Haskell platform from [Haskell-Platform](https://www.haskell.org/platform/), you may enconter compilation problems if you have                                     
-a system with PIE (position independent executables) enabled by default (such as Ubuntu, Debian etc).                                                                                         
+However, if you plan to install the Haskell platform from [Haskell-Platform](https://www.haskell.org/platform/), you may encounter compilation problems if you have a system with PIE (position independent executables) enabled by default (such as Ubuntu, Debian etc.).                                                                                         
                                                                                                                                                                                               
 If it is your case, you have to edit the GHC settings file at:                                                                                                                                
                                                                                                                                                                                               
@@ -45,9 +43,9 @@ If it is your case, you have to edit the GHC settings file at:
 and change the `compiler supports -no-pie` flag from "NO" to "YES".                                                                                                                           
                                                                                                                                                                                               
                                                                                                                                                                                             
-## Obtaining Source Codes                                                                                                                                                                    
+## Obtaining the Source Codes                                                                                                                                                                    
                                                                                                                                                                                              
-Clone the source codes from the GitHub repository with the following command:                                                                                                                
+Clone the source codes of PFQ from the GitHub repository with the following command:                                                                                                                
                                                                                                                                                                                              
 `git clone https://github.com/pfq/PFQ.git`                                                                                                                                                   
                                                                                                                                                                                              
@@ -58,7 +56,7 @@ Clone the source codes from the GitHub repository with the following command:
                                                                                                                                                                                              
 `stack Build.hs --build-type=Release install`                                                                                                                                                
                                                                                                                                                                                              
-The command configures, compiles and installs PFQ framework satisfying the dependencies and the correct order for building the components.                                                   
+The command will configure, compile and install the framework satisfying the dependencies of the libraries and the correct order for building the various components.                                                   
                                                                                                                                                                                              
 * Alternatively, you can specify the list of components you want to build from the command line. The following command shows the targets available:                                          
                                                                                                                                                                                              
